@@ -1,0 +1,1079 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brenda Calzada · Portafolio</title>
+<meta name="claude:search" content="Web personal de portafolio con currículum, demos interactivas de aplicaciones de gestión, dashboards de Power BI y una bandeja que muestra sus correos automáticos: planificación estratégica, voluntariado, gestión de restaurante, automatizaciones con Power Platform y agentes de IA. El visitante cambia de app con pestañas y prueba cada función con datos ficticios. Estilo limpio en blanco con un bloque amarillo, tipo landing de desarrolladora.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#101418);--ink:light-dark(#101418,#eef1f4);--sl:light-dark(#56606b,#9aa5b1);--ln:light-dark(#e3e7eb,#283038);--soft:light-dark(#f4f6f8,#171d23);--card:light-dark(#fff,#141a20);--y:#ffd84a;--yi:#101418;--a:#1683c4}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+h1,h2,h3{line-height:1.05;margin:0}
+h1{font-size:clamp(36px,5.4vw,56px);font-weight:800;letter-spacing:-.02em}
+h2{font-size:clamp(28px,3.6vw,40px);font-weight:800;letter-spacing:-.01em}
+h3{font-size:19px;font-weight:700;line-height:1.25}
+p{margin:0}
+.band{padding-block:clamp(28px,4vw,64px);padding-inline:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--ln);padding:12px max(5vw,16px)}
+nav .in{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+nav b{font-weight:800;margin-right:auto}
+nav a{text-decoration:none;color:var(--sl);font-weight:600;font-size:15px}
+nav a:hover{color:var(--ink)}
+.hero{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:end}
+.role{font-size:clamp(18px,2vw,22px);font-weight:600;margin-top:14px}
+.pitch{color:var(--sl);margin-top:14px;max-width:62ch;font-size:17px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.chip{border:1px solid var(--ln);border-radius:99px;padding:4px 12px;font-size:14px;font-weight:600;color:var(--sl)}
+.slab{background:var(--y);color:var(--yi);border-radius:18px;padding:24px;display:grid;gap:18px}
+.slab div{display:grid;grid-template-columns:minmax(0,auto) minmax(0,1fr);gap:16px;align-items:center}
+.slab strong{min-width:4.8ch;font-size:clamp(34px,4.4vw,48px);font-weight:800;line-height:1;letter-spacing:-.02em}
+.slab span{font-size:17px;font-weight:700;line-height:1.3}
+.slab small{display:block;font-size:14px;font-weight:500;opacity:.75}
+.sk{display:grid;grid-template-columns:minmax(0,auto) minmax(0,1fr);gap:6px 16px;margin:20px 0 0}.sk dt{font-weight:700}.sk dd{margin:0;color:var(--sl)}
+.cta{display:inline-block;margin-top:22px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:700;padding:12px 20px;border-radius:10px}
+/* showcase */
+.show{background:var(--soft);border-block:1px solid var(--ln)}
+.head{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:20px}
+.head p{color:var(--sl);max-width:60ch}
+.tabs{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px;margin-bottom:22px}
+.card{display:flex;flex-direction:column;justify-content:flex-start;align-items:stretch;text-align:left;padding:0;overflow:hidden;border-radius:14px;font-weight:400;border:2px solid var(--ln);background:var(--card)}
+.card:hover{border-color:var(--ink)}
+.card[aria-selected=true]{border-color:var(--c);box-shadow:0 0 0 3px color-mix(in srgb,var(--c) 25%,transparent)}
+.pv{flex:none;height:74px;background:color-mix(in srgb,var(--c) 12%,var(--card));padding:10px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;align-content:end}
+.pv i{display:block;background:var(--c);border-radius:4px 4px 0 0;opacity:.85}
+.pv b{grid-column:1/-1;height:10px;border-radius:5px;background:var(--c);align-self:start;width:60%}
+.cb{display:block;padding:12px 14px 14px}
+.cb strong{display:block;font-size:16px;line-height:1.25}
+.cb span{display:block;font-size:14px;color:var(--sl);margin-top:2px}
+.cb em{display:inline-block;font-style:normal;font-size:12.5px;font-weight:700;margin-top:8px;padding:2px 8px;border-radius:99px;background:var(--soft);color:var(--sl)}
+.how{display:flex;flex-wrap:wrap;gap:8px 20px;margin:-6px 0 16px;font-weight:600;font-size:15px}
+.how span::before{content:attr(data-n);display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--ink);color:var(--bg);font-size:13px;margin-right:8px}
+button{font:inherit;cursor:pointer;min-height:44px;border-radius:10px;border:1px solid var(--ln);background:var(--card);color:var(--ink);padding:8px 16px;font-weight:700}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--a);outline-offset:2px}
+.stage{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:24px;align-items:start}
+.side{background:var(--card);border:1px solid var(--ln);border-radius:16px;padding:20px;display:grid;gap:14px}
+.side .who{color:var(--sl);font-size:14px;font-weight:600}
+.side p{font-size:15.5px}
+.fx{display:grid;gap:6px}
+.fx button{text-align:left;display:flex;gap:10px;align-items:center;font-weight:600;font-size:15px;padding:10px 12px}
+.fx button::before{content:"";width:10px;height:10px;border-radius:50%;border:2px solid var(--a);flex:none}
+.fx button[aria-current=true]{border-color:var(--a);background:color-mix(in srgb,var(--a) 10%,var(--card))}
+.fx button[aria-current=true]::before{background:var(--a)}
+.tech{font-size:14px;color:var(--sl)}
+.note{font-size:13px;color:var(--sl)}
+/* browser frame */
+.win{background:var(--card);border:1px solid var(--ln);border-radius:16px;overflow:hidden;box-shadow:0 24px 60px -30px rgba(16,20,24,.45)}
+.bar{display:flex;align-items:center;gap:8px;padding:10px 14px;background:var(--soft);border-bottom:1px solid var(--ln)}
+.bar i{width:11px;height:11px;border-radius:50%;background:var(--ln)}
+.url{margin-left:10px;flex:1;background:var(--card);border:1px solid var(--ln);border-radius:8px;padding:4px 10px;font-size:13px;color:var(--sl);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.apph{display:flex;align-items:center;gap:12px;padding:12px 18px;background:var(--a);color:#fff;flex-wrap:wrap}
+.apph b{font-size:16px;margin-right:auto}
+.apph button{min-height:36px;padding:4px 12px;background:transparent;color:#fff;border-color:rgba(255,255,255,.45);font-size:14px}
+.apph button[aria-current=true]{background:#fff;color:var(--a)}
+.body{padding:18px;min-height:440px}
+.k{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin-bottom:16px}
+.k div{border:1px solid var(--ln);border-radius:12px;padding:12px}
+.k strong{display:block;font-size:26px;font-weight:800;line-height:1.1}
+.k span{font-size:13px;color:var(--sl)}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--ln)}
+.row:last-child{border-bottom:0}
+.row small{grid-column:1/-1;color:var(--sl);font-size:13px}
+.trk{grid-column:1/-1;height:8px;border-radius:9px;background:var(--soft);overflow:hidden}
+.trk i{display:block;height:100%;background:var(--a);border-radius:9px;transition:width .5s}
+.clk{cursor:pointer;border-radius:10px;padding-inline:8px;margin-inline:-8px}
+.clk:hover{background:var(--soft)}
+label{display:block;font-size:14px;font-weight:700;margin:12px 0 6px}
+input,select{font:inherit;font-size:16px;width:100%;min-height:44px;padding:8px 12px;border-radius:10px;border:1px solid var(--ln);background:var(--card);color:var(--ink)}
+.go{background:var(--a);border-color:var(--a);color:#fff;margin-top:14px}
+.ghost{background:transparent}
+.g2{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+.box{border:1px solid var(--ln);border-radius:12px;padding:14px}
+.msg{margin-top:14px;padding:12px 14px;border-radius:12px;background:color-mix(in srgb,var(--a) 12%,var(--card));font-weight:600}
+.msg.warn{background:color-mix(in srgb,#e8a400 20%,var(--card))}
+.msg.bad{background:color-mix(in srgb,#d33 16%,var(--card))}
+.big{font-size:44px;font-weight:800;line-height:1;color:var(--a)}
+.pill{display:inline-block;font-size:12.5px;font-weight:700;padding:2px 10px;border-radius:99px;background:var(--soft);border:1px solid var(--ln)}
+.pill.on{background:var(--a);color:#fff;border-color:var(--a)}
+.steps{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0}
+.steps span{flex:1 1 90px;text-align:center;font-size:13px;font-weight:700;padding:8px 6px;border-radius:10px;background:var(--soft);color:var(--sl)}
+.steps span.done{background:var(--a);color:#fff}
+.bars{display:flex;align-items:end;gap:8px;height:160px;padding-top:10px}
+.bars div{flex:1;display:flex;flex-direction:column;align-items:center;gap:6px;height:100%;justify-content:end;font-size:12.5px;color:var(--sl)}
+.bars i{width:100%;max-width:46px;background:var(--a);border-radius:6px 6px 0 0;transition:height .5s}
+.seg{display:flex;gap:6px;margin-bottom:12px;flex-wrap:wrap}
+.seg button{min-height:38px;padding:4px 12px;font-size:14px}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.chat{display:grid;gap:10px;max-height:300px;overflow-y:auto;padding:4px}
+.bub{max-width:85%;padding:10px 14px;border-radius:14px;font-size:15px}
+.bub.u{justify-self:end;background:var(--a);color:#fff;border-bottom-right-radius:4px}
+.bub.b{background:var(--soft);border-bottom-left-radius:4px}
+.sug{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}
+.sug button{min-height:38px;font-size:14px;font-weight:600;padding:4px 12px}
+.ok{color:#1b8a4b;font-weight:700}.ko{color:#c62828;font-weight:700}
+.list label{display:flex;gap:10px;align-items:center;font-weight:600;margin:0;padding:8px 0;border-bottom:1px solid var(--ln)}
+.list input{width:22px;min-height:22px}
+.inbox{margin-top:20px;background:var(--card);border:1px solid var(--ln);border-radius:16px;overflow:hidden}
+.ibar{display:flex;gap:12px;align-items:center;flex-wrap:wrap;padding:12px 18px;border-bottom:1px solid var(--ln);background:var(--soft)}
+.ibar .pill{margin-left:auto}
+.ibody{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);min-height:260px;max-height:420px}
+.mlist{overflow-y:auto;border-right:1px solid var(--ln)}
+.mi{display:flex;gap:10px;align-items:flex-start;width:100%;text-align:left;border:0;border-bottom:1px solid var(--ln);border-radius:0;background:transparent;padding:12px 14px;font-weight:400}
+.mi b{display:block;font-size:14.5px;line-height:1.3}
+.mi[aria-current=true]{background:var(--soft)}
+.dot{width:10px;height:10px;border-radius:50%;flex:none;margin-top:5px}
+.mread{overflow-y:auto}
+.mh{color:#fff;font-weight:700;padding:12px 16px}
+@media(max-width:700px){.ibody{grid-template-columns:minmax(0,1fr);max-height:none}.mlist{max-height:240px;border-right:0;border-bottom:1px solid var(--ln)}}
+.flow{list-style:none;padding:0;margin:26px 0 0;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:0}
+.flow li{position:relative;padding:0 14px 0 0}
+.flow li::after{content:"";position:absolute;top:28px;left:64px;right:8px;height:3px;background:var(--y)}
+.flow li:last-child::after{display:none}
+.flow svg{width:56px;height:56px;padding:13px;border-radius:50%;background:var(--y);fill:none;stroke:var(--yi);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;position:relative;z-index:1}
+.flow b{display:block;font-size:17px;margin:14px 0 4px}.flow span{display:block;font-size:15px}.flow small{display:block;margin-top:8px;font-size:13.5px;font-weight:700;color:var(--sl)}
+@media(max-width:1000px){.flow{grid-template-columns:minmax(0,1fr);gap:18px}.flow li{display:grid;grid-template-columns:56px minmax(0,1fr);column-gap:14px;padding:0}.flow li>*:not(svg){grid-column:2}.flow svg{grid-row:1/4}.flow b{margin-top:4px}.flow li::after{top:56px;bottom:-18px;left:27px;right:auto;width:3px;height:auto}}
+.lnk{min-height:0;padding:0;border:0;background:none;color:var(--ink);font-weight:700;text-decoration:underline;font-size:inherit}
+/* experience */
+.tl{display:grid;gap:0;margin-top:28px}
+.job{display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr);gap:24px;padding:24px 0;border-top:1px solid var(--ln)}
+.job .when{color:var(--sl);font-weight:700;font-size:15px}
+.job h3 span{display:block;font-size:15px;color:var(--sl);font-weight:600;margin-top:4px}
+.job ul{margin:12px 0 0;padding-left:20px}
+.job li{margin:4px 0}
+.hl{background:var(--y);color:var(--yi);font-weight:800;padding:0 6px;border-radius:5px}
+.span{height:10px;border-radius:9px;background:var(--soft);position:relative;margin-top:10px;overflow:hidden}
+.span i{position:absolute;top:0;bottom:0;background:var(--ink);border-radius:9px}
+.proj{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:14px}
+.proj button{background:var(--soft);border:1px solid transparent;border-radius:12px;padding:14px;text-align:left;font-weight:400;display:flex;flex-direction:column;justify-content:flex-start;align-items:flex-start}.proj button:hover{border-color:var(--ink)}.go2{display:block;margin-top:6px;font-weight:700;color:var(--ink)!important}
+.proj b{display:block}
+.proj span{font-size:14px;color:var(--sl)}
+.edu{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;margin-top:24px}
+.edu > div{border-top:3px solid var(--ink);padding-top:14px}
+.edu h3{margin-bottom:10px}
+.edu p{margin:6px 0;color:var(--sl)}
+.edu p b{color:var(--ink)}
+.lv{display:grid;grid-template-columns:90px minmax(0,1fr) 36px;gap:10px;align-items:center;margin:8px 0;font-weight:600}
+.lv .trk{grid-column:auto}
+.lv .trk i{background:var(--ink)}
+footer{background:var(--ink);color:var(--bg)}
+footer .in{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:end}
+footer p{opacity:.8}
+@media(max-width:900px){.hero,.stage{grid-template-columns:minmax(0,1fr)}.job{grid-template-columns:minmax(0,1fr);gap:8px}}
+@media(max-width:600px){nav a{font-size:14px}nav .in{gap:12px}.body{padding:14px}.big{font-size:36px}}
+.certs{list-style:none;padding:0;margin:8px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px}.certs li{border:1px solid var(--ln);border-radius:10px;padding:10px 12px;line-height:1.35}
+nav .lang{display:inline-flex;border:1px solid var(--ln);border-radius:999px;overflow:hidden}nav .lang button{border:0;border-radius:0;min-height:32px;padding:4px 10px;font-size:13px;background:transparent}nav .lang button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}.ctas .cta{margin-top:0}.cta.alt{background:transparent;color:var(--ink);border:2px solid var(--ink);padding:10px 18px}.cta.y{background:#ffd84a;color:#101418}.cta.y2{background:transparent;color:var(--bg);border:2px solid var(--bg);padding:10px 18px}
+.glab{font-weight:800;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--sl);margin:0 0 10px}
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-bottom:26px}.feat .card .pv{height:96px}.feat .card strong{font-size:19px}.feat .card .why{display:block;margin-top:6px;font-weight:600;color:var(--ink)}.feat .card .star{position:absolute;top:10px;right:10px;background:#ffd84a;color:#101418;font-weight:800;font-size:12px;padding:3px 8px;border-radius:999px}.feat .card{position:relative}
+body.shot nav,body.shot header,body.shot footer,body.shot section:not(#apps),body.shot #apps .head,body.shot #apps .how,body.shot #tabs,body.shot #side,body.shot .toast{display:none!important}body.shot #apps{padding:0!important}body.shot #apps .in{padding:0;max-width:none}body.shot .stage{display:block;margin:0}body.shot .win{margin:0;border-radius:0}
+</style>
+</head>
+<body>
+<nav><div class="in"><b>Brenda Calzada</b><a href="#apps">Proyectos</a><a href="#experiencia">Experiencia</a><a href="#formacion">Formación</a><a href="cv-brenda-calzada.pdf" data-cv download>CV</a><a href="https://www.linkedin.com/in/brendacalzada-data/" target="_blank" rel="noopener">LinkedIn</a><span class="lang"><button data-a="lang" data-i="es" data-lang="es" aria-pressed="true">ES</button><button data-a="lang" data-i="en" data-lang="en" aria-pressed="false">EN</button></span></div></nav>
+
+<header class="band"><div class="in hero">
+  <div>
+    <h1>Brenda Calzada</h1>
+    <p class="role">Analista de datos y BI · Automatización · Pamplona</p>
+    <p class="pitch">Ingeniera ambiental con máster, especializada en análisis de datos. Convierto datos de producción, calidad y seguridad en decisiones: estadística, modelos de datos y dashboards en Power BI. Y automatizo lo que se repite.</p>
+    <dl class="sk"><dt>Análisis</dt><dd>Python (pandas) · R · estadística y SPC · SQL · OLAP</dd><dt>BI</dt><dd>Power BI · DAX · Power Query · Report Builder</dd><dt>Automatización</dt><dd>Power Automate · Power Apps · Apps Script · Google Drive, Sheets y Gmail · SharePoint</dd><dt>IA</dt><dd>Copilot Studio · API de Claude · OCR</dd><dt>Programación</dt><dd>R (microeco, vegan) · Python · Linux y Bash · QIIME 2 · Node.js · Git</dd></dl>
+    <div class="ctas"><a class="cta" href="#apps">Ver mis proyectos ↓</a><a class="cta alt" href="cv-brenda-calzada.pdf" data-cv download>Descargar CV (PDF)</a><a class="cta alt" href="https://www.linkedin.com/in/brendacalzada-data/" target="_blank" rel="noopener">LinkedIn</a></div>
+  </div>
+  <div class="slab" aria-label="Resultados">
+    <div><strong>−40 %</strong><span>de tiempo en hacer informes<small>Granja Los Alecos</small></span></div>
+    <div><strong>+25 %</strong><span>de eficiencia operativa<small>Granja Los Alecos</small></span></div>
+    <div><strong>−35 %</strong><span>de tiempo en el reporte de seguridad<small>Hydro-Navarra</small></span></div>
+  </div>
+</div></header>
+
+<section class="band show" id="apps"><div class="in">
+  <div class="head"><h2>Mis proyectos</h2><p>Apps, dashboards, análisis y automatizaciones. Puedes abrirlos aquí mismo, con datos inventados.</p></div>
+  <div class="how"><span data-n="1">Elige un proyecto</span><span data-n="2">Pulsa sus funciones</span><span data-n="3">Recibe al momento los correos que envía solo</span></div>
+  <div id="tabs"></div>
+  <div class="stage">
+    <aside class="side" id="side"></aside>
+    <div class="win" id="win">
+      <div class="bar"><i></i><i></i><i></i><span class="url" id="url"></span><button class="mbtn" data-a="mail-go">Correos <b id="mcount">0</b></button></div>
+      <div class="apph" id="apph"></div>
+      <div class="body" id="body"></div>
+    </div>
+  </div>
+  <div id="toast" class="toast" hidden></div>
+  <div class="inbox" id="inbox"><div class="ibar"><b id="mtitle">Bandeja de correo</b><span class="note">Lo que las apps envían solas mientras las usas</span><span class="pill on" id="mbadge">0</span></div><div class="ibody"><div id="mlist" class="mlist"></div><div id="mread" class="mread"></div></div></div>
+  <p class="note" style="margin-top:14px">Demos recreadas con datos ficticios: no contienen datos de clientes, voluntarios ni empresas.</p>
+</div></section>
+
+<section class="band" id="experiencia"><div class="in">
+  <h2>Experiencia</h2>
+  <div class="tl" id="tl"></div>
+</div></section>
+
+<section class="band" id="metodo"><div class="in">
+  <h2>Cómo trabajo</h2><p class="pitch">Del dato en bruto a una herramienta que el equipo usa cada día, en siete pasos.</p>
+  <ol class="flow"><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M16 16l5 5"/></svg><b>La pregunta</b><span>Qué decisión hay que tomar y con qué dato.</span><small>Entrevistas · proceso</small></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg><b>Los datos</b><span>Los extraigo, los limpio y los modelo.</span><small>SQL · Power Query · SAP · OLAP</small></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20h18M6 16l4-6 4 3 5-8"/></svg><b>El análisis</b><span>Estadística para separar señal de ruido.</span><small>Python · R · SPC</small></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 16v-4M12 16V8M16 16v-6"/></svg><b>Los dashboards</b><span>Dashboards e informes que se leen en segundos.</span><small>Power BI · DAX · .rdl</small></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M9 7h6M9 11h6M9 15h3"/></svg><b>La herramienta</b><span>Una app a medida para que el equipo trabaje sin Excel.</span><small>Power Apps · Apps Script · web</small></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg><b>Los avisos</b><span>Todo se actualiza y avisa solo, por correo.</span><small>Power Automate · correos · IA</small></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5"/></svg><b>La formación</b><span>Enseño a usarla y la entrego con su guía.</span><small>Sesiones · guías · soporte</small></li></ol>
+</div></section>
+
+<section class="band show" id="formacion"><div class="in">
+  <h2>Formación e idiomas</h2>
+  <div class="edu">
+    <div><h3>Formación</h3>
+      <p><b>Máster en Agrobiología Ambiental</b><br>Universidad Pública de Navarra (UPNA) y Universidad del País Vasco (UPV/EHU) · 2022–2024 · título oficial<br>Trabajo de fin de máster: efecto de la sequía en el microbioma del suelo y de la rizosfera de la alfalfa en las Bardenas Reales, con QIIME 2 en Linux y estadística en R. <button class="lnk" data-a="goapp" data-i="tfm|dis">Probar el análisis →</button></p>
+      <p><b>Maestría en Ciencias Ambientales</b><br>Universidad Autónoma de San Luis Potosí (México) · 2020–2022</p>
+      <p><b>English as a Second Language (ESL)</b><br>University of Belize · 2018–2019 · programa intensivo de inmersión en inglés</p>
+      <p><b>Grado en Ingeniería Ambiental</b><br>Universidad Tecnológica de Querétaro, UTEQ (México) · 2013–2017</p>
+      <h3 style="margin-top:18px">Cursos y certificaciones</h3>
+      <ul class="certs"><li style="border-color:var(--a,#0f6cbd);border-width:2px"><b>Adopción de Microsoft Intune</b><br><span class="note">4Elitech, formación de Grupo Cosmos XXI · diciembre de 2026 · <b style="background:#ffd84a;color:#101418;padding:1px 6px;border-radius:999px">En curso</b></span></li><li style="border-color:var(--a,#0f6cbd);border-width:2px"><b>IA generativa con Microsoft Copilot para impulsar la productividad</b><br><span class="note">ESIC, formación de Grupo Cosmos XXI · diciembre de 2026 · <b style="background:#ffd84a;color:#101418;padding:1px 6px;border-radius:999px">En curso</b></span></li><li><b>Claude Code 101</b><br><span class="note">Anthropic · 2026</span></li><li><b>Introduction to subagents</b><br><span class="note">Anthropic · 2026</span></li><li><b>Introduction to agent skills</b><br><span class="note">Anthropic · 2026</span></li><li><b>PRL Metal: personal de oficinas</b><br><span class="note">Preventium, formación de Grupo Cosmos XXI · 2026 · 6 horas</span></li><li><b>Power BI</b><br><span class="note">Santander Open Academy · 2024 · 8 horas</span></li><li><b>Python</b><br><span class="note">Santander Open Academy · 2024 · 8 horas</span></li><li><b>Introducción a la ciencia de datos</b><br><span class="note">Santander Open Academy, contenido de IE University · 2024 · 6 horas</span></li><li><b>Habilidades y competencias clave para el mundo profesional</b><br><span class="note">Santander, ANUIES y FESE · 2021</span></li><li><b>Introducción a las habilidades digitales</b><br><span class="note">Santander, ANUIES y FESE · 2021</span></li><li><b>Teaching Knowledge Test (TKT), módulos 1 a 3</b><br><span class="note">Cambridge · 2020</span></li><li><b>APTIS, nivel global B2 (cuatro destrezas)</b><br><span class="note">British Council · 2019</span></li></ul>
+    </div>
+    <div><h3>Idiomas</h3>
+      <div class="lv"><span>Español</span><div class="trk"><i style="width:100%"></i></div><span>Nativo</span></div>
+      <div class="lv"><span>Inglés</span><div class="trk"><i style="width:75%"></i></div><span>B2</span></div>
+      <p>Inglés acreditado con APTIS B2 y Teaching Knowledge Test (Cambridge).</p>
+    </div>
+  </div>
+</div></section>
+
+<footer class="band"><div class="in">
+  <div><h2>¿Hablamos?</h2><p>Busco proyectos de análisis de datos, BI y automatización.</p><div class="ctas"><a class="cta y" href="https://www.linkedin.com/in/brendacalzada-data/" target="_blank" rel="noopener">Escríbeme por LinkedIn</a><a class="cta y2" href="cv-brenda-calzada.pdf" data-cv download>Descargar CV (PDF)</a></div></div>
+  <p>Demos con datos ficticios · 2026</p>
+</div></footer>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const eur=n=>n.toLocaleString('es-ES',{minimumFractionDigits:2,maximumFractionDigits:2});
+
+/* ---------- datos ficticios ---------- */
+const ejes=['Territorio','Economía circular','Cohesión social','Gobernanza','Innovación'];
+const oes=[
+ {id:'OE1',t:'Reducir emisiones del transporte comarcal',eje:0,av:62,esp:[['OEsp 1.1','Ampliar rutas de bus a demanda',70],['OEsp 1.2','Red de puntos de recarga',54]],ind:[['Viajes en transporte público',8420,12000],['Puntos de recarga activos',27,50]]},
+ {id:'OE2',t:'Cerrar el ciclo de residuos orgánicos',eje:1,av:48,esp:[['OEsp 2.1','Compostaje en municipios',55],['OEsp 2.2','Recogida separada en hostelería',41]],ind:[['Toneladas compostadas',310,650],['Locales adheridos',84,200]]},
+ {id:'OE3',t:'Impulsar el empleo verde local',eje:1,av:35,esp:[['OEsp 3.1','Formación en oficios verdes',40],['OEsp 3.2','Ayudas a empresas circulares',30]],ind:[['Personas formadas',96,300]]},
+ {id:'OE4',t:'Garantizar el acceso a servicios básicos',eje:2,av:71,esp:[['OEsp 4.1','Servicios itinerantes',78],['OEsp 4.2','Vivienda rural asequible',64]],ind:[['Municipios con servicio itinerante',22,28]]},
+ {id:'OE5',t:'Coordinar entidades del plan',eje:3,av:83,esp:[['OEsp 5.1','Mesas de seguimiento trimestral',90],['OEsp 5.2','Validación de datos compartida',76]],ind:[['Entidades que reportan a tiempo',38,45]]},
+ {id:'OE6',t:'Digitalizar la gestión pública local',eje:4,av:44,esp:[['OEsp 6.1','Trámites en línea',52],['OEsp 6.2','Datos abiertos',36]],ind:[['Trámites digitalizados',61,140]]}
+];
+const acts=[
+ {n:'Taller de cocina comunitaria',d:'Hoy, 10:00–13:00',pin:'4821',h:3,af:12,ins:10},
+ {n:'Acompañamiento escolar',d:'Hoy, 17:00–19:00',pin:'1936',h:2,af:8,ins:8},
+ {n:'Recogida de alimentos',d:'Sábado, 9:00–14:00',pin:'7754',h:5,af:20,ins:11}
+];
+const vols=[['Lucía Martín','M'],['Javier Ruiz','H'],['Aitana López','M'],['Mikel Etxeberria','H'],['Sara Gómez','M'],['Álex Díaz','O'],['Nerea Iriarte','M'],['Omar Haddad','H']];
+const rng=t=>{let h=2166136261;for(const ch of t)h=Math.imul(h^ch.charCodeAt(0),16777619);return()=>{h=Math.imul(h^h>>>15,2246822507);h=Math.imul(h^h>>>13,3266489909);return((h^=h>>>16)>>>0)/4294967296}};
+const n0=x=>Math.round(x).toLocaleString('es-ES'),p1=x=>x.toFixed(1).replace('.',',')+' %',eu=x=>n0(x)+' €',hh=x=>x.toFixed(1).replace('.',',')+' h';
+const D=(id,n,ar,em,sl,so,k,b,l)=>({id,n,ar,em,sl,so,k,b,l});
+const DBL=[
+ D('gc','Indicadores generales del grupo','Dirección','Grupo Cosmos XXI','Planta',['Planta 1','Planta 2','Planta 3'],[['Facturación',4.2e6,eu,true],['OEE medio',76,p1,true],['Entregas a tiempo',88,p1,true],['Scrap',2.4,p1,false]],['Facturación por planta',['Planta 1','Planta 2','Planta 3'],100],['Facturación mensual',4e6]),
+ D('kpi','Cuadro de KPIs con semáforo','Dirección','Grupo Cosmos XXI','Área',['Operaciones','Calidad','Compras'],[['KPIs en objetivo',18,n0,true],['KPIs en rojo',4,n0,false],['Cumplimiento',82,p1,true],['Acciones abiertas',11,n0,false]],['Cumplimiento por área',['Operaciones','Calidad','Compras','Personas','Medio ambiente'],100],['Cumplimiento global',82]),
+ D('oee','OEE con datos de PLC','Producción','Grupo Cosmos XXI','Turno',['Mañana','Tarde','Noche'],[['OEE',74,p1,true],['Disponibilidad',88,p1,true],['Rendimiento',90,p1,true],['Calidad',96,p1,true]],['OEE por línea',['L1','L2','L3','L4','L5','L6'],100],['OEE mensual',74]),
+ D('prep','Preparaciones y cambios de formato','Producción','Grupo Cosmos XXI','Línea',['L1','L2','L3'],[['Cambios',212,n0,true],['Tiempo medio',38,x=>n0(x)+' min',false],['Dentro de estándar',71,p1,true],['Horas perdidas',134,hh,false]],['Minutos por cambio',['L1','L2','L3','L4','L5'],60],['Tiempo medio por mes',38]),
+ D('scrap','Scrap y PPM','Calidad','Grupo Cosmos XXI','Causa',['Material','Proceso','Máquina'],[['Scrap',2.3,p1,false],['Coste',38400,eu,false],['Piezas rechazadas',5120,n0,false],['Reclamaciones',3,n0,false]],['Scrap por causa',['Material','Proceso','Máquina','Mano de obra','Otros'],1200],['Coste mensual de scrap',38000]),
+ D('muro','Muros de calidad por cliente','Calidad','Grupo Cosmos XXI','Cliente',['Cliente A','Cliente B','Cliente C'],[['No conformidades',14,n0,false],['Cerradas a tiempo',86,p1,true],['PPM',420,n0,false],['Auditorías',6,n0,true]],['No conformidades por cliente',['Cliente A','Cliente B','Cliente C','Cliente D','Cliente E'],8],['PPM mensual',420]),
+ D('auto','Autocontroles con capacidad Cpk','Calidad','Grupo Cosmos XXI','Línea',['L1','L2','L3'],[['Autocontroles',3480,n0,true],['Conformes',97.6,p1,true],['Pendientes de firma',22,n0,false],['Alertas',5,n0,false]],['Autocontroles por línea',['L1','L2','L3','L4','L5'],900],['Conformes por mes',97]),
+ D('mto','Mantenimiento preventivo (IATF)','Mantenimiento','Grupo Cosmos XXI','Tipo',['Correctivo','Preventivo'],[['OT abiertas',64,n0,false],['Preventivo cumplido',91,p1,true],['MTBF',142,hh,true],['MTTR',2.6,hh,false]],['OT por equipo',['Prensas','Hornos','Robots','Compresores','Grúas'],30],['OT cerradas por mes',180]),
+ D('comp','Plataforma de compras con SAP','Comercial','Grupo Cosmos XXI','Familia',['Materia prima','Servicios','Repuestos'],[['Gasto',1.3e6,eu,false],['Proveedores activos',148,n0,true],['Plazo medio de entrega',9,x=>n0(x)+' días',false],['Ahorro',42000,eu,true]],['Gasto por familia',['Materia prima','Servicios','Repuestos','Energía','Transporte'],500],['Gasto mensual',1.3e6]),
+ D('vent','Ventas real vs presupuesto y forecast','Comercial','Grupo Cosmos XXI','Mercado',['España','Europa','Resto'],[['Ventas',3.9e6,eu,true],['Pedidos',612,n0,true],['Cartera',2.1e6,eu,true],['Margen',18.4,p1,true]],['Ventas por mercado',['España','Francia','Alemania','Italia','Resto'],100],['Ventas mensuales',3.9e6]),
+ D('granja','Producción y eficiencia','Producción','Granja Los Alecos','Centro',['Centro norte','Centro sur'],[['Producción',48200,n0,true],['Coste por unidad',1.42,x=>x.toFixed(2).replace('.',',')+' €',false],['Eficiencia',91,p1,true],['Horas de reporting',6,hh,false]],['Producción por línea',['Línea 1','Línea 2','Línea 3','Línea 4'],14000],['Producción mensual',48000]),
+ D('gcomp','Compras y materias primas','Compras','Granja Los Alecos','Familia',['Materias primas','Envases','Servicios'],[['Gasto',612000,eu,false],['Pedidos',384,n0,true],['Entregas a tiempo',93,p1,true],['Variación de precio',3.1,p1,false]],['Gasto por familia',['Materias primas','Envases','Servicios','Energía','Transporte'],260000],['Gasto mensual',612000]),
+ D('gprue','Pruebas y ensayos','Calidad','Granja Los Alecos','Tipo de prueba',['Laboratorio','Campo'],[['Pruebas realizadas',146,n0,true],['Dentro de especificación',94,p1,true],['Ensayos abiertos',7,n0,false],['Días hasta resultado',4,x=>n0(x)+' días',false]],['Pruebas por tipo',['Materia prima','Producto','Proceso','Agua','Ambiente'],40],['Pruebas dentro de especificación',94]),
+ D('ehs','Seguridad y medio ambiente','EHS','Hydro-Navarra','Área',['Fundición','Mecanizado','Almacén'],[['Incidentes',23,n0,false],['Días sin accidente',64,n0,true],['Revisiones',412,n0,true],['Residuos reciclados',78,p1,true]],['Incidentes por equipo',['Carretillas','Grúas','Puentes grúa','Plataformas'],9],['Incidentes por mes',4]),
+ D('sqdc','Cuadro SQDC por centro (12 días, semanas y meses)','Dirección','Grupo Cosmos XXI','Centro',['Centro 1','Centro 2','Centro 3'],[['Absentismo',3.8,p1,false],['Reclamaciones de calidad',2,n0,false],['Tasa de servicio',96,p1,true],['OEE',75,p1,true]],['Accidentes por centro (12 meses)',['Centro 1','Centro 2','Centro 3','Centro 4','Centro 5'],6],['Eficiencia mano de obra por mes',92]),
+ D('dsa','Días sin accidentes por centro','Dirección','Grupo Cosmos XXI','Centro',['Centro 1','Centro 2','Centro 3'],[['Días sin accidente',148,n0,true],['Accidentes con baja',1,n0,false],['Accidentes sin baja',4,n0,false],['Centros sin accidentes este año',3,n0,true]],['Días desde el último accidente',['Centro 1','Centro 2','Centro 3','Centro 4','Centro 5'],320],['Accidentes por mes',3]),
+ D('lecc','Lecciones aprendidas de calidad','Calidad','Grupo Cosmos XXI','Planta',['Planta 1','Planta 2','Planta 3'],[['Lecciones',46,n0,true],['Aplicabilidad',72,p1,true],['Acciones cerradas a tiempo',81,p1,true],['Acciones en demora',7,n0,false]],['Acciones por estado',['Cerradas','En ejecución','En demora'],30],['Lecciones aplicadas por mes',8]),
+ D('carte','Cartera de pedidos y forecast','Comercial','Grupo Cosmos XXI','Sector',['Automoción','Industrial','Otros'],[['Cartera',2.4e6,eu,true],['Facturación prevista',3.1e6,eu,true],['Cumplimiento',94,p1,true],['Diferencia de precio',-1.2,p1,false]],['Cartera por planta',['Planta 1','Planta 2','Planta 3','Planta 4'],900000],['Facturación real vs prevista',300000]),
+ D('prov','Panel de proveedores: calificación y riesgo','Compras','Grupo Cosmos XXI','Tipo de proveedor',['Materia prima','Servicios','Transporte'],[['Puntuación media',78,n0,true],['Con ISO 9001 vigente',84,p1,true],['Cuestionario RSC',69,p1,true],['Certificados caducados',12,n0,false]],['Proveedores por calificación',['A','B','C','D'],60],['Gasto con proveedores críticos',120000]),
+ D('mtoh','Horas de mantenimiento por clase de orden','Mantenimiento','Grupo Cosmos XXI','Centro',['Centro 1','Centro 2','Centro 3'],[['Horas reales',3260,hh,false],['Preventivo',58,p1,true],['Correctivo',42,p1,false],['Equipos con más horas',12,n0,false]],['Horas por clase de orden',['Preventivo','Correctivo','Mejora','Legal'],1400],['Horas por mes',290]),
+ D('dstk','Desviación de stock por componente','Logística','Grupo Cosmos XXI','Centro',['Centro 1','Centro 2'],[['Componentes revisados',540,n0,true],['Con desviación',38,n0,false],['Desviación total',-2.1,p1,false],['Valor ajustado',18200,eu,false]],['Desviación por familia',['Aluminio','Acero','Plásticos','Embalaje'],6],['Desviación por periodo',3]),
+ D('gcomp2','Compras de ganado: penalizaciones y decomisos','Compras','Granja Los Alecos','Proveedor',['Proveedor A','Proveedor B','Proveedor C'],[['Animales comprados',18400,n0,true],['Penalizaciones',2.8,p1,false],['Decomisos',1.1,p1,false],['Lotes liquidados',212,n0,true]],['Decomisos por motivo',['Pleuritis','Abscesos','Hepatitis','Otros'],120],['Compras por semana',1800]),
+ D('gstk','Stock fresco y congelado por palé','Logística','Granja Los Alecos','Almacén',['Fresco','Congelado'],[['Palés en cámara',486,n0,true],['Kg en stock',92400,n0,true],['Próximos a caducar',14,n0,false],['Dentro de peso objetivo',95,p1,true]],['Kg por tipo de producto',['Canal','Despiece','Elaborado','Subproducto'],40000],['Movimientos por mes',2600]),
+ D('glot','Entradas de lotes por granja','Producción','Granja Los Alecos','Tipo de granja',['Cebo','Transición','Madres'],[['Lotes',96,n0,true],['Animales entrados',31200,n0,true],['Granjas',28,n0,true],['Bajas',2.6,p1,false]],['Entradas por granja',['Granja 1','Granja 2','Granja 3','Granja 4','Granja 5'],2400],['Entradas por mes',2600]),
+ D('hrev','Revisiones de seguridad por área y turno','EHS','Hydro-Navarra','Equipo',['Carretillas','Polipastos','Puentes grúa'],[['Revisiones esta semana',96,n0,true],['Con defecto',7,n0,false],['Bocina y luces OK',97,p1,true],['Áreas al día',5,n0,true]],['Revisiones por área',['Prensas','Almacén','Fundición','Mecanizados','Mantenimiento','Corrección'],30],['Revisiones por semana',90]),
+ D('gjam','Secadero de jamones: stock, merma y estancia','Producción','Granja Los Alecos','Tipo de jamón',['Blanco','Ibérico'],[['Piezas en secadero',38600,n0,true],['Merma media',31.4,p1,false],['Días medios de estancia',214,n0,false],['Ocupación del secadero',87,p1,true]],['Piezas por fase',['Salado','Post-salado','Estufaje','Secado','Expedición'],12000],['Expediciones por mes',3200]),
+ D('gpgan','Pruebas ganaderas: rendimiento, magro y grasa','Calidad','Granja Los Alecos','Genética',['Genética A','Genética B','Genética C'],[['Animales en prueba',2480,n0,true],['Rendimiento canal',78.6,p1,true],['Magro medio',61.2,p1,true],['Espesor de grasa',14.8,x=>x.toFixed(1).replace('.',',')+' mm',false]],['Magro por rango de peso',['< 85 kg','85–95 kg','95–105 kg','> 105 kg'],65],['Animales en prueba por mes',260]),
+ D('gliq','Autoliquidaciones por proveedor','Compras','Granja Los Alecos','Matadero',['Matadero 1','Matadero 2'],[['Animales liquidados',5240,n0,true],['Kg canal',486000,n0,true],['Precio medio canal',2.04,x=>x.toFixed(2).replace('.',',')+' €/kg',false],['Rendimiento real',77.9,p1,true]],['Importe por proveedor',['Proveedor A','Proveedor B','Proveedor C','Proveedor D'],320000],['Importe liquidado por semana',240000])
+];
+const DBC=DBL.filter(d=>d.em==='Grupo Cosmos XXI');
+function spc(){
+ const P=S.spc,ch=SPCH[P.c],r=rng(P.c+P.l+P.seed),g=()=>{let u=0,v=0;while(!u)u=r();v=r();return Math.sqrt(-2*Math.log(u))*Math.cos(2*Math.PI*v)};
+ const n=30,sub=5,pts=[];for(let i=0;i<n;i++){const sh=P.shift&&i>=20?ch.s*1.6:0;let m=0;for(let j=0;j<sub;j++)m+=ch.m+sh+g()*ch.s;pts.push(m/sub)}
+ const all=[];const r2=rng(P.c+P.l+P.seed+'h');const g2=()=>{let u=0;while(!u)u=r2();return Math.sqrt(-2*Math.log(u))*Math.cos(2*Math.PI*r2())};for(let i=0;i<150;i++)all.push(ch.m+(P.shift&&i>=100?ch.s*1.6:0)+g2()*ch.s);
+ const mean=all.reduce((a,b)=>a+b,0)/all.length,sd=Math.sqrt(all.reduce((a,b)=>a+(b-mean)**2,0)/(all.length-1));
+ const cl=ch.m,se=ch.s/Math.sqrt(sub),ucl=cl+3*se,lcl=cl-3*se;
+ const cp=(ch.u-ch.lo)/(6*sd),cpk=Math.min(ch.u-mean,mean-ch.lo)/(3*sd),out=all.filter(x=>x>ch.u||x<ch.lo).length;
+ const bad=pts.map((p,i)=>p>ucl||p<lcl||(i>=7&&pts.slice(i-7,i+1).every(q=>q>cl))||(i>=7&&pts.slice(i-7,i+1).every(q=>q<cl)));
+ const nb=bad.filter(Boolean).length;
+ const lo=Math.min(lcl,...pts)-se,hi=Math.max(ucl,...pts)+se,Y=v=>(100-(v-lo)/(hi-lo)*100).toFixed(1),X=i=>(i/(n-1)*100).toFixed(1);
+ const bins=14,b0=ch.lo-ch.s,b1=ch.u+ch.s,bw=(b1-b0)/bins,hs=Array(bins).fill(0);all.forEach(x=>{const k=Math.min(bins-1,Math.max(0,Math.floor((x-b0)/bw)));hs[k]++});const hm=Math.max(...hs);
+ const pct=v=>((v-b0)/(b1-b0)*100).toFixed(1);
+ const sw=Math.max(.01,Math.min(.95,.62-(P.shift?.5:0)+(r()-.5)*.3));
+ const f=x=>x.toFixed(ch.d).replace('.',',');
+ return `<div class="seg" style="align-items:center"><label for="spcc" style="margin:0;font-size:13px">Característica</label><select id="spcc" data-a="spc-c" style="width:auto;min-height:38px;font-size:14px">${Object.keys(SPCH).map(k=>`<option ${k===P.c?'selected':''}>${k}</option>`).join('')}</select>
+  <label for="spcl" style="margin:0 0 0 6px;font-size:13px">Línea</label><select id="spcl" data-a="spc-l" style="width:auto;min-height:38px;font-size:14px">${['L1','L2','L3','L4'].map(k=>`<option ${k===P.l?'selected':''}>${k}</option>`).join('')}</select>
+  <button data-a="spc-sh" style="min-height:38px;font-size:14px">${P.shift?'Quitar el desplazamiento':'Simular desplazamiento del proceso'}</button><button data-a="spc-new" style="min-height:38px;font-size:14px">Nuevos datos</button></div>
+  <div class="k"><div><span>Cp</span><strong style="color:${cp>=1.33?'#1b8a4b':'#c62828'}">${cp.toFixed(2).replace('.',',')}</strong><span>objetivo ≥ 1,33</span></div><div><span>Cpk</span><strong style="color:${cpk>=1.33?'#1b8a4b':'#c62828'}">${cpk.toFixed(2).replace('.',',')}</strong><span>centrado del proceso</span></div><div><span>Media · σ</span><strong>${f(mean)}</strong><span>σ = ${f(sd)} ${ch.un}</span></div><div><span>Puntos fuera de control</span><strong style="color:${nb?'#c62828':'#1b8a4b'}">${nb}</strong><span>reglas de Western Electric</span></div></div>
+  <div class="box"><b>Gráfico de control X̄ (subgrupos de ${sub})</b><div style="position:relative;height:190px;margin-top:10px"><svg viewBox="0 0 100 100" preserveAspectRatio="none" style="position:absolute;inset:0;width:100%;height:100%;overflow:visible">
+   ${[[ucl,'#c62828'],[cl,'var(--sl)'],[lcl,'#c62828']].map(l=>`<line x1="0" x2="100" y1="${Y(l[0])}" y2="${Y(l[0])}" stroke="${l[1]}" stroke-dasharray="3 2" vector-effect="non-scaling-stroke"/>`).join('')}
+   <polyline points="${pts.map((p,i)=>X(i)+','+Y(p)).join(' ')}" fill="none" stroke="var(--a)" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>
+   ${pts.map((p,i)=>`<i style="position:absolute;left:calc(${X(i)}% - 5px);top:calc(${Y(p)}% - 5px);width:10px;height:10px;border-radius:50%;background:${bad[i]?'#c62828':'var(--a)'}"></i>`).join('')}
+   <span class="note" style="position:absolute;right:0;top:calc(${Y(ucl)}% - 20px)">LSC ${f(ucl)}</span><span class="note" style="position:absolute;right:0;top:calc(${Y(lcl)}% + 2px)">LIC ${f(lcl)}</span></div></div>
+  <div class="g2" style="margin-top:12px"><div class="box"><b>Histograma y límites de especificación</b><div style="position:relative;height:130px;margin-top:10px;display:flex;align-items:end;gap:2px">${hs.map(h=>`<i style="flex:1;height:${(h/hm*100).toFixed(0)}%;background:var(--a);opacity:.8;border-radius:3px 3px 0 0"></i>`).join('')}
+   <span style="position:absolute;left:${pct(ch.lo)}%;top:0;bottom:0;border-left:2px dashed #c62828"></span><span style="position:absolute;left:${pct(ch.u)}%;top:0;bottom:0;border-left:2px dashed #c62828"></span></div><p class="note">LIE ${f(ch.lo)} · LSE ${f(ch.u)} ${ch.un} · ${out} de 150 piezas fuera de especificación</p></div>
+  <div class="box"><b>Estadística en Python y R</b><div class="row"><span>Normalidad, Shapiro-Wilk (R)</span><b>p = ${sw.toFixed(2).replace('.',',')}</b><small>${sw>.05?'Se acepta normalidad: el Cpk es fiable.':'No es normal: revisar causas especiales antes de usar el Cpk.'}</small></div>
+   <div class="row"><span>Atípicos, método IQR (pandas)</span><b>${all.filter(x=>Math.abs(x-mean)>2.7*sd).length}</b></div>
+   <div class="row"><span>Tendencia, regresión lineal (statsmodels)</span><b>${P.shift?'Sube':'Estable'}</b></div></div></div>
+  <p class="note" style="margin-top:10px">Los datos salen de los cubos OLAP de autocontroles; los cálculos se hacen con scripts de Python y R dentro de Power BI. Recreación con datos ficticios.</p>`;
+}
+const SPCH={'Diámetro del eje':{m:25,s:.012,lo:24.95,u:25.05,un:'mm',d:3},'Par de apriete':{m:42,s:.9,lo:38,u:46,un:'Nm',d:1},'Dureza':{m:58,s:.6,lo:56,u:60,un:'HRC',d:1}};
+const RDL=[
+ {n:'Informe mensual de KPIs',p:3,cols:['Indicador','Objetivo','Real','Estado'],row:(r,i)=>{const o=Math.round(70+r()*25),re=Math.round(o*(.85+r()*.25));return [['OEE','Entregas a tiempo','Scrap','Absentismo','Preventivo','PPM','Rotación de stock','Consumo energético','Horas de formación','Reclamaciones'][i%10]+(i>9?' · planta '+(1+(i%3)):''),o+' %',re+' %',re>=o?'En objetivo':'Fuera']}},
+ {n:'Parte de mantenimiento por equipo',p:2,cols:['OT','Equipo','Tipo','Horas','Estado'],row:(r,i)=>['OT-'+(5210+i),['Prensa 4','Horno 2','Robot 7','Compresor 1','Puente grúa 3'][i%5],r()>.4?'Preventivo':'Correctivo',(1+r()*5).toFixed(1).replace('.',','),r()>.25?'Cerrada':'Abierta']},
+ {n:'Autocontroles de calidad',p:2,cols:['Fecha','Línea','Control','Resultado'],row:(r,i)=>[(1+i)+'/11/2026','L'+(1+i%4),['Dimensional','Visual','Par de apriete','Dureza'][i%4],r()>.08?'Conforme':'No conforme']},
+ {n:'Factura a proveedor',p:1,cols:['Concepto','Cantidad','Precio','Importe'],row:(r,i)=>{const q=Math.ceil(r()*20),pr=Math.round(20+r()*180);return [['Portes nacionales','Palets','Horas de carretilla','Gestión de residuos','Servicio urgente'][i%5],q,pr+' €',(q*pr).toLocaleString('es-ES')+' €']}}
+];
+function rdl(){
+ const B=S.bi,R=RDL[B.rr],pg=Math.min(B.rp,R.p),r=rng(R.n+pg+B.rm),rows=Array.from({length:R.p===1?5:10},(_,i)=>R.row(r,i+(pg-1)*10));
+ return `<div class="seg" style="align-items:center"><label for="brr" style="margin:0;font-size:13px">Informe</label><select id="brr" data-a="bi-rr" style="width:auto;min-height:38px;font-size:14px">${RDL.map((x,i)=>`<option value="${i}" ${i===B.rr?'selected':''}>${esc(x.n)}</option>`).join('')}</select>
+  <label for="brm" style="margin:0 0 0 6px;font-size:13px">Mes</label><select id="brm" data-a="bi-rm" style="width:auto;min-height:38px;font-size:14px">${['Noviembre 2026','Octubre 2026'].map(m=>`<option ${m===B.rm?'selected':''}>${m}</option>`).join('')}</select></div>
+  <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-bottom:10px"><button data-a="bi-pg" data-i="-1" ${pg<=1?'disabled':''}>◀</button><span class="note">Página ${pg} de ${R.p}</span><button data-a="bi-pg" data-i="1" ${pg>=R.p?'disabled':''}>▶</button><button data-a="bi-exp" data-i="PDF">Exportar PDF</button><button data-a="bi-exp" data-i="Excel">Exportar Excel</button><button data-a="bi-mail">Suscribir por correo</button></div>
+  ${B.rmsg}
+  <div style="background:var(--soft);padding:14px;border-radius:12px"><div style="background:#fff;color:#101418;max-width:560px;margin:0 auto;aspect-ratio:1/1.414;padding:6%;box-shadow:0 4px 18px rgba(0,0,0,.18);display:flex;flex-direction:column;font-size:12.5px">
+   <div style="display:flex;justify-content:space-between;align-items:start;border-bottom:2px solid #a77800;padding-bottom:8px"><div><b style="font-size:16px">${esc(R.n)}</b><br>${esc(B.rm)}</div><div style="background:#a77800;color:#fff;font-weight:800;padding:6px 10px;border-radius:4px">EMPRESA</div></div>
+   <table style="width:100%;border-collapse:collapse;margin-top:12px"><tr>${R.cols.map(c=>`<th style="text-align:left;background:#f3ecd9;padding:5px">${c}</th>`).join('')}</tr>${rows.map(x=>`<tr>${x.map(c=>`<td style="padding:5px;border-bottom:1px solid #e6e6e6;${c==='Fuera'||c==='No conforme'||c==='Abierta'?'color:#c62828;font-weight:700':''}">${esc(c)}</td>`).join('')}</tr>`).join('')}</table>
+   <div style="margin-top:auto;display:flex;justify-content:space-between;color:#666;font-size:11px;border-top:1px solid #ddd;padding-top:6px"><span>Generado automáticamente · datos ficticios</span><span>Página ${pg} de ${R.p}</span></div></div></div>`;
+}
+const ORG=[['Marta Goñi','Dirección general','Dirección',1],['Iker Sanz','Director de operaciones','Operaciones',1],['Ana Lizarraga','Jefa de producción','Operaciones',0],['Pablo Ruiz','Responsable de mantenimiento','Operaciones',0],['Elena Arbizu','Responsable de RRHH','Personas',1],['Jon Ibarra','Técnico de selección','Personas',0],['Laura Vidal','Responsable de medio ambiente','EHS',1],['David Mena','Técnico de prevención','EHS',0]];
+const FOR=[['Iker Sanz','Prevención de riesgos (60 h)',120],['Ana Lizarraga','Manejo de carretillas',18],['Pablo Ruiz','Trabajos en altura',-4],['Jon Ibarra','Primeros auxilios',75],['David Mena','Espacios confinados',25]];
+const LEG=[['Autorización ambiental integrada','Laura Vidal','15/02/2027',61],['Inspección de equipos a presión','Pablo Ruiz','30/12/2026',14],['Declaración anual de residuos','Laura Vidal','01/03/2027',75],['Revisión de extintores (OCA)','David Mena','20/01/2027',35]];
+const eqs=['Carretilla 03','Carretilla 07','Grúa móvil 01','Puente grúa nave 2','Plataforma elevadora 02'];
+const chk=['Frenos y freno de mano','Bocina y luces','Horquillas y cadenas sin daños','Sin fugas de aceite','Cinturón de seguridad'];
+const pmx=()=>({fol:'S-00'+S.pm.folio,tk:S.pm.tk||'',rfc:S.pm.rfc||'',wa:S.pm.wa?' Además te la mandaremos por WhatsApp.':'',waicon:S.pm.wa?'WhatsApp · ':''});
+const num=x=>{const n=parseFloat(String(x).replace(',','.'));return isNaN(n)?0:n};
+const pagos0=[['P-0029','Abarrotes La Esquina',4870,'pedido por Laura (cocina) · antes del 15/12','Pagado',0],['P-0030','Gas Regional',2290,'pedido por Samuel (barra) · antes del 16/12','Pagado',0],['P-0031','Pollería San Juan',3150,'pedido por Laura (cocina) · antes del 18/12','Pendiente',0]];
+const facP=[['Gas Regional','FA-1021',2290,'P-0030'],['Abarrotes La Esquina','B-5530',4870,'P-0029'],['Pollería San Juan','PSJ-311',3150,'P-0031'],['Pescados del Golfo','PG-889',3600,null]];
+const mov=[['16/12 09:40','Transferencia a Gas Regional',-2290,'Pago P-0030'],['16/12 11:02','Transferencia a Abarrotes La Esquina',-4870,'Pago P-0029'],['16/12 12:15','Depósito del terminal de tarjetas',12802.37,'Cierre del 15/12'],['16/12 13:30','Transferencia recibida «coctel»',190,null]];
+
+/* ---------- estado ---------- */
+/* ---------- vistas añadidas ---------- */
+const PAFL=[
+ ['Granja Los Alecos','Facturas a proveedores','Cada liquidación nueva','Genera el .rdl en PDF con Report Builder, pide PIN de control y lo envía al proveedor'],
+ ['Granja Los Alecos','Autoliquidaciones diarias','Cada mañana','Exporta el informe diario de sacrificio y lo deja en SharePoint con aviso a compras'],
+ ['Granja Los Alecos','Informes en Teams sin Premium','Botón en Power Apps','Pide el informe, lo genera en PDF y lo muestra dentro de Teams'],
+ ['Granja Los Alecos','Avisos de stock y caducidad','Cada día','Correo con los palés próximos a caducar y fuera de peso objetivo'],
+ ['Hydro-Navarra','Incidencias de equipos a mantenimiento','Formulario enviado','Crea la incidencia, avisa a mantenimiento y al responsable de área por correo'],
+ ['Hydro-Navarra','Revisiones de seguridad','Checklist con fallo','Bloquea el equipo, avisa a EHS y guarda la revisión para el Power BI'],
+ ['Hydro-Navarra','Resumen semanal HSE','Cada lunes','Revisiones por área y turno y equipos pendientes'],
+ ['Grupo Cosmos XXI','Agente 3DExperience','PDF y CSV en SharePoint','Extrae proyectos del PDF, une el CSV de tareas con un Office Script y genera el Excel de retrasos'],
+ ['Grupo Cosmos XXI','Flujo documental','Archivo nuevo en SharePoint','Python lee el documento, rellena el Excel, crea el PDF y un resumen con IA'],
+ ['Grupo Cosmos XXI','Solicitudes de RRHH','Formulario en el hub','Aprobación del responsable y aviso a la persona'],
+ ['Grupo Cosmos XXI','Datos ambientales por planta','Cada mes','Recordatorio a cada planta y consolidación para el EINF'],
+ ['Grupo Cosmos XXI','Alertas de autocontroles','Medida fuera de tolerancia','Aviso a calidad con la característica, el puesto y el Cpk']];
+function paFlows(){const co=S.pa.fco||'Todas',l=PAFL.filter(f=>co==='Todas'||f[0]===co);
+ return `<div class="seg">${['Todas','Granja Los Alecos','Hydro-Navarra','Grupo Cosmos XXI'].map(c=>`<button aria-pressed="${co===c}" data-a="pa-fco" data-i="${c}">${c}</button>`).join('')}</div>
+ <p class="note" style="margin:8px 0">${PAFL.length} flujos de Power Automate en tres empresas. Cada uno: disparador, qué hace y a quién avisa.</p>
+ ${l.map(f=>`<div class="row"><span><b>${esc(f[1])}</b><br><span class="note">${esc(f[0])} · cuando: ${esc(f[2])}</span><br>${esc(f[3])}</span></div>`).join('')}`}
+
+function pmIA(){const P=S.pm,ia=P.ia||0,rs=P.rsp||0;
+ const msgs=[['¿Tienen mesa para 6 el sábado a las 21:00?','Hola. Sí, el sábado a las 21:00 tenemos sitio para 6. Puedes reservar en la app, en Reservas, y te llega la confirmación al correo. ¡Te esperamos!'],
+  ['Pedí mi factura hace 3 días y no me ha llegado','Hola. Tu solicitud del ticket 1-50312 está con la contadora desde el lunes. En cuanto la tengamos te llega al correo y a «Mis facturas». Si quieres, te aviso también por WhatsApp.'],
+  ['¿Cuál es el horario del domingo?','Hola. El domingo abrimos de 9:00 a 18:00. La cocina cierra a las 17:30.']];
+ return `<div class="g2"><div class="box"><b>Lectura del ticket con IA</b><p class="note" style="margin:4px 0 10px">El cliente sube la foto del ticket y la IA rellena la solicitud.</p>
+  <div style="background:#fff;border:1px dashed #b9c0c7;padding:12px;font:12px/1.5 monospace;max-width:230px">RESTAURANTE EJEMPLO<br>Ticket 1-50312<br>16/12/2026 14:52<br>2 x Enchiladas ... 310,00<br>1 x Agua de horchata 45,00<br>TOTAL ....... $355,00<br>Pago: TARJETA</div>
+  <button class="go" data-a="pm-ia" style="margin-top:10px">${ia?'Volver a leer':'Leer el ticket'}</button>
+  ${ia?`<div class="msg">✓ Leído: folio <b>1-50312</b> · fecha <b>16/12/2026</b> · total <b>$355,00</b> · pago <b>tarjeta</b>. El folio no está repetido y el ticket es de este mes. Formulario rellenado.</div>`:''}</div>
+  <div class="box"><b>«¿Qué le respondo?»</b><p class="note" style="margin:4px 0 10px">Respuesta con el estado real de la solicitud y la ficha del restaurante (Claude).</p>
+  <select data-a="pm-rsp" id="pmrsp">${msgs.map((m,i)=>`<option value="${i}" ${i===rs?'selected':''}>${esc(m[0])}</option>`).join('')}</select>
+  <div class="msg" style="margin-top:10px">${esc(msgs[rs][1])}</div></div></div>
+  <div class="box" style="margin-top:12px"><b>Todo lo que hace la app</b><ul style="margin:8px 0 0 18px;columns:2;gap:24px">${['Tres apps instalables en el móvil: clientes, caja y administración','Lectura del ticket con IA y control de folios repetidos','Lectura automática del correo de la contadora (PDF y XML del CFDI)','Aviso al cliente por correo y WhatsApp','Recordatorio de la Constancia de Situación Fiscal cada 6 meses','Facturas de proveedores: lectura del XML, errores y reclamación automática','Recordatorio de complementos de pago','Cierre de caja con foto y aviso a las 17:00','Comisiones del terminal de tarjetas y arqueos del saldo','Confirmación de transferencias leyendo los correos del banco','Conciliación de pagos con el banco','Proveedores, pedidos y compras de la semana','Reservas con estado y aviso','Bandejas de trabajo y etiquetas en Gmail','Papelera para recuperar lo borrado','Informes quincenales y mensuales en PDF','Estadísticas de visitas y uso de la app','Despliegue automático con GitHub Actions y clasp'].map(x=>`<li>${x}</li>`).join('')}</ul></div>`}
+
+function anExtra(v){const A=S.an;
+ if(v==='act'){const T=[['T-101','Ampliar rutas de bus a demanda','Mancomunidad A','OE1','En curso'],['T-102','Licitar 12 puntos de recarga','Ayuntamiento B','OE1','Pendiente'],['T-118','Compostaje comunitario en 5 municipios','Mancomunidad C','OE2','En curso'],['T-121','Campaña de recogida en hostelería','Asociación D','OE2','Finalizada'],['T-140','Plan de empleo verde','Agencia E','OE3','En curso'],['T-152','Portal de datos abiertos del plan','Coordinación','OE4','Finalizada'],['T-160','Convocatoria de innovación rural','Agencia E','OE5','Pendiente'],['T-163','Mapa de proyectos financiados','Coordinación','OE4','En curso']];
+  const f=A.af||'Todas',l=T.filter(t=>f==='Todas'||t[4]===f);
+  return `<div class="seg">${['Todas','Pendiente','En curso','Finalizada'].map(x=>`<button aria-pressed="${f===x}" data-a="an-af" data-i="${x}">${x} (${x==='Todas'?T.length:T.filter(t=>t[4]===x).length})</button>`).join('')}</div>
+  <p class="note" style="margin:8px 0">467 tareas en el plan real; aquí 8 de ejemplo. Cada tarea cuelga de una actuación, un objetivo y una entidad responsable.</p>
+  ${l.map(t=>`<div class="row"><span><b>${t[0]}</b> ${esc(t[1])}<br><span class="note">${esc(t[2])} · ${t[3]}</span></span><b>${t[4]}</b></div>`).join('')}`}
+ if(v==='indic'){const I=[['Viajes en transporte público','Simple','viajes registrados','—',8420,12000],['% de municipios con compostaje','Agregado','municipios con compostaje','municipios del plan',38,60],['Locales adheridos a la recogida','Simple','locales','—',84,200],['% de tareas finalizadas del OE','Agregado','tareas finalizadas','tareas del OE',41,100],['Empleos verdes creados','Simple','contratos','—',126,250]];
+  return `<p class="note" style="margin-bottom:10px">45 indicadores con numerador, denominador y meta. Los 22 agregados se calculan solos a partir de las tareas. Nunca se promedian indicadores distintos entre sí.</p>
+  ${I.map(i=>`<div class="row"><span><b>${esc(i[0])}</b><br><span class="note">${i[1]} · ${esc(i[2])}${i[3]!=='—'?' / '+esc(i[3]):''}</span></span><b>${i[4].toLocaleString('es-ES')} / ${i[5].toLocaleString('es-ES')}</b>${trk(Math.round(i[4]/i[5]*100))}</div>`).join('')}`}
+ if(v==='mig'){const st=A.mig||0,L=[['Indicadores',45,'Matriz!C4:K48'],['Tareas',467,'Tareas!A2:N468'],['Relaciones objetivo–actuación',153,'Relaciones!A2:F154'],['Requerimientos',86,'Req!A2:H87']];
+  return `<p class="note" style="margin-bottom:10px">La matriz Excel del cliente se importa con un identificador fijo por registro y la celda de origen, para poder rastrear cada dato.</p>
+  <button class="go" data-a="an-mig">${st?'Importar de nuevo':'Importar la matriz Excel'}</button>
+  ${st?L.map(r=>`<div class="row"><span><b>${r[0]}</b><br><span class="note">origen: ${r[2]} · versión 3</span></span><b>✓ ${r[1]}</b></div>`).join('')+'<div class="msg">✓ 751 registros importados en 36 tablas. 0 duplicados. 3 relaciones marcadas para validar.</div>':''}`}
+ if(v==='usr'){const p=[['Administración','✓','✓','✓','✓'],['Validación','✓','✓','✓',''],['Edición','✓','✓','',''],['Consulta','✓','','','']];
+  return `<table style="width:100%;border-collapse:collapse;font-size:14px"><tr>${['Perfil','Ver','Editar','Validar','Administrar'].map(h=>`<th style="text-align:left;border-bottom:1px solid #ddd;padding:6px">${h}</th>`).join('')}</tr>${p.map(r=>`<tr>${r.map(c=>`<td style="padding:6px;border-bottom:1px solid #eee">${c}</td>`).join('')}</tr>`).join('')}</table>
+  <div class="k" style="margin-top:14px"><div><strong>0,12 s</strong><span>por llamada con caché (antes 5–11 s)</span></div><div><strong>16</strong><span>versiones publicadas</span></div><div><strong>15/15</strong><span>pruebas automáticas</span></div><div><strong>2</strong><span>accesos: Google y GitHub Pages</span></div></div>`}
+}
+
+function fxExtra(v){const F=S.fx;
+ if(v==='mi'){return F.mi?`<h3>Hola, Laura</h3><div class="k"><div><strong>46 h</strong><span>de voluntariado este año</span></div><div><strong>12</strong><span>actividades</span></div><div><strong>2</strong><span>inscripciones abiertas</span></div><div><strong>30 días</strong><span>de sesión</span></div></div>
+  ${[['Recogida de alimentos','12/12','4 h'],['Taller de inglés','05/12','2 h'],['Ruta solidaria','28/11','5 h']].map(r=>`<div class="row"><span><b>${r[0]}</b><br><span class="note">${r[1]}</span></span><b>${r[2]}</b></div>`).join('')}
+  <button data-a="fx-cert">Descargar certificado de horas</button>${F.cert?'<div class="msg">✓ Certificado en PDF enviado a tu correo.</div>':''}`
+  :`<div style="max-width:360px;margin:10px auto"><h3>Mi área</h3><p class="note">Sin contraseñas: te mandamos un código de 6 cifras.</p><label for="fxm">Correo</label><input id="fxm" value="laura@correo-ejemplo.es"><button class="go" data-a="fx-mi" style="width:100%">Recibir código y entrar</button></div>`}
+ if(v==='act'){const a=F.ac||0;return `<p class="note" style="margin-bottom:10px">El equipo da de alta, actualiza y cierra actividades desde una sola app. Todo queda en una misma hoja, sin romperla.</p>
+  ${[['Recogida de alimentos','Abierta'],['Taller de inglés','Abierta'],['Ruta solidaria','Cerrada']].map((r,i)=>`<div class="row"><span><b>${r[0]}</b><br><span class="note">${i===0&&a?'Cerrada · 38 asistentes, 21 mujeres, 16 hombres, 1 otro':r[1]}</span></span>${i===0&&!a?'<button data-a="fx-close">Cerrar y volcar totales</button>':''}</div>`).join('')}
+  ${a?'<div class="msg">✓ Actividad cerrada. Totales volcados al cuadro de mando y aviso a la responsable.</div>':''}`}
+ if(v==='gh'){const g=F.gh||0;return `<p class="note" style="margin-bottom:10px">Repositorio del equipo con una carpeta por app. Cada cambio lanza una GitHub Action que prepara el HTML para pegarlo en la web.</p>
+  <button class="go" data-a="fx-gh">Simular un cambio en la app de horas</button>
+  ${['Commit en main','GitHub Action: regenerar HTML (137 KB → 46 KB)','Aviso «Actualizar en Elementor» al responsable de la web','Incidencias y fallos: a la desarrolladora'].map((s,i)=>`<div class="row"><span>${i<g?'✓':'○'} ${s}</span></div>`).join('')}`}
+ if(v==='crm'){const c=F.crm||0;return `<p class="note" style="margin-bottom:10px">Migración de la base de voluntariado del Excel al CRM, con conciliación entre las dos fuentes.</p>
+  <button class="go" data-a="fx-crm">${c?'Repetir conciliación':'Conciliar Excel y CRM'}</button>
+  ${c?`<div class="k" style="margin-top:12px"><div><strong>121</strong><span>activas en el Excel</span></div><div><strong>127</strong><span>en el CRM</span></div><div><strong>4</strong><span>duplicados</span></div><div><strong>2</strong><span>fichas incompletas</span></div></div><div class="msg">✓ Teléfonos normalizados a +34 para WhatsApp. 120 activas: 70 mujeres, 49 hombres, 1 no binaria.</div>`:''}`}
+}
+
+const S={doe:{ea:6,eb:5,eab:5,seed:0},tfm:{var:'Biomasa seca',seed:0,step:0,rnd:0},spc:{c:'Diámetro del eje',l:'L1',shift:false,seed:0},hub:{dep:'Todos',dias:14,sol:[['Jon Ibarra','29/12 – 31/12','Asuntos propios','Pendiente'],['Ana Lizarraga','23/12 – 26/12','Vacaciones','Pendiente'],['David Mena','02/12 – 04/12','Vacaciones','Aprobada']],ret:[['Aceite usado','Gestor Residuos Norte',420,'02/12'],['Virutas metálicas','Reciclajes del Ebro',1850,'05/12'],['Cartón y papel','Reciclajes del Ebro',610,'09/12']],mes:'Noviembre',leg:{}},bi:{ar:'Todas',cur:'oee',f:{},rr:0,rp:1,rm:'Noviembre 2026',rmsg:''},hn:{inc:[['INC-041','Grúa móvil 01','Avería','Alta: equipo parado',1],['INC-040','Carretilla 07','Daño por golpe','Media',2]],n:42,rv:{},rmsg:'',revs:42},mail:[],mo:0,app:2,v:{},an:{perfil:'Edición',eje:-1,oe:null,logged:false,rep:'',af:'Todas',mig:0},fx:{hrs:14,msg:'',insMsg:'',per:'semana',lista:{}},pm:{folio:0,step:0,wa:false,mis:0,misErr:false,cons:false,res:[['Mariana López','4','Vie 18/12, 21:00','Cena',true],['Grupo Torres','12','Dom 20/12, 15:30','Cumpleaños',false]],deb:'8077.50',cre:'4980.00',saldo:'',pag:pagos0.map(p=>p.slice()),comp:[['Bolsas para basura jumbo',false],['Servilletas, 6 paquetes',true],['Limones, 10 kg',false]],conc:false},ck:{chat:[['b','Hola, soy el agente de KPI. Pregúntame por cualquier indicador.']],area:'Todas'},pa:{inv:0,rep:'',dl:false,flow:-1},rd:{step:0,area:'Todas',log:[]}};
+S.rd.log=[['b','Hola, gracias por tu tiempo. ¿Qué tarea repites más a lo largo de la semana?']];
+
+const bars=(arr,max)=>`<div class="bars">${arr.map(([l,v])=>`<div><b style="color:var(--ink)">${v}</b><i style="height:${Math.round(v/max*100)}%"></i>${esc(l)}</div>`).join('')}</div>`;
+const trk=p=>`<div class="trk"><i style="width:${p}%"></i></div>`;
+
+/* ---------- apps ---------- */
+const apps=[
+{
+ key:'an',co:'ind',name:'Alianza Navarra 2030',color:'#1683c4',url:'an2030.app/plan',
+ who:'Plataforma para una consultora medioambiental · 2026',
+ what:'Sustituye el Excel compartido de un plan estratégico de 5 ejes, 6 objetivos estratégicos y 13 específicos. Modelo de 36 tablas, migración de la matriz con trazabilidad, 44 pantallas, 4 perfiles con PIN, 45 indicadores (22 automáticos), validación trimestral, informes en Excel, PowerPoint y PDF y avisos por correo.',
+ tech:'Apps Script · Google Sheets · Google Drive · HTML/CSS/JS · caché (CacheService) · GitHub Pages · 36 tablas, 44 pantallas',
+ views:[['login','Acceso con correo y PIN'],['panel','Panel de avance del plan'],['obj','Objetivos navegables con ficha'],['act','Actuaciones y tareas','Tareas'],['indic','Indicadores con numerador y denominador','Indicadores'],['mig','Migración de la matriz Excel','Migración'],['usr','Perfiles, permisos y rendimiento','Perfiles'],['inf','Informes automáticos'],['flujos','Correos automáticos','Correos']],
+ render(v){
+  const A=S.an;
+  if(A.logged&&['act','indic','mig','usr'].includes(v))return anExtra(v);
+  if(v==='login'||!A.logged) return `<div style="max-width:380px;margin:20px auto">
+   <h3>Entrar en la plataforma</h3><p class="note" style="margin-top:6px">Cuatro perfiles con permisos distintos.</p>
+   <label for="anm">Correo</label><input id="anm" value="tecnica@entidad-ejemplo.es">
+   <label for="anp">PIN</label><input id="anp" value="••••" inputmode="numeric">
+   <label for="anr">Perfil</label><select id="anr">${['Administración','Validación','Edición','Consulta'].map(p=>`<option ${p===A.perfil?'selected':''}>${p}</option>`).join('')}</select>
+   <button class="go" data-a="an-login" style="width:100%">Entrar</button></div>`;
+  if(v==='panel'){
+   const tot=Math.round(oes.reduce((s,o)=>s+o.av,0)/oes.length);
+   const pe=ejes.map((e,i)=>{const l=oes.filter(o=>o.eje===i);return [e,l.length?Math.round(l.reduce((s,o)=>s+o.av,0)/l.length):0]});
+   return `<div class="k"><div><strong>${tot}%</strong><span>avance del plan</span></div><div><strong>6</strong><span>objetivos estratégicos</span></div><div><strong>13</strong><span>objetivos específicos</span></div><div><strong>22</strong><span>indicadores automáticos</span></div></div>
+   <h3>Avance por eje</h3>${bars(pe,100)}<p class="note" style="margin-top:8px">Perfil activo: ${esc(A.perfil)}${A.perfil==='Consulta'?' (solo lectura)':''}</p>`;
+  }
+  if(v==='obj'){
+   if(A.oe){const o=oes.find(x=>x.id===A.oe);return `<button class="ghost" data-a="an-back">← Objetivos</button>
+    <h3 style="margin:14px 0 4px">${o.id} · ${esc(o.t)}</h3><p class="note">Eje ${esc(ejes[o.eje])} · avance ${o.av}%</p>
+    <div class="g2" style="margin-top:14px"><div class="box"><b>Objetivos específicos</b>${o.esp.map(e=>`<div class="row"><span>${e[0]} · ${esc(e[1])}</span><b>${e[2]}%</b>${trk(e[2])}</div>`).join('')}</div>
+    <div class="box"><b>Indicadores (numerador / meta)</b>${o.ind.map(i=>`<div class="row"><span>${esc(i[0])}</span><b>${i[1].toLocaleString('es-ES')} / ${i[2].toLocaleString('es-ES')}</b>${trk(Math.round(i[1]/i[2]*100))}</div>`).join('')}</div></div>
+    ${A.perfil==='Validación'||A.perfil==='Administración'?'<button class="go" data-a="an-val">Validar datos del trimestre</button>':''}<div id="anmsg"></div>`;}
+   const l=oes.filter(o=>A.eje<0||o.eje===A.eje);
+   return `<div class="seg"><button aria-pressed="${A.eje<0}" data-a="an-eje" data-i="-1">Todos</button>${ejes.map((e,i)=>`<button aria-pressed="${A.eje===i}" data-a="an-eje" data-i="${i}">${esc(e)}</button>`).join('')}</div>
+   ${l.length?l.map(o=>`<div class="row clk" data-a="an-oe" data-i="${o.id}" tabindex="0" role="button"><span><b>${o.id}</b> ${esc(o.t)}</span><b>${o.av}%</b>${trk(o.av)}<small>${esc(ejes[o.eje])} · ${o.esp.length} objetivos específicos · pulsa para ver la ficha</small></div>`).join(''):'<p class="note">Este eje aún no tiene objetivos estratégicos asignados.</p>'}`;
+  }
+  return `<h3>Calendario de informes</h3><p class="note" style="margin:6px 0 12px">Se generan con los datos validados, sin copiar y pegar.</p>
+   ${[['Informe trimestral T4','Excel y PDF','15 ene'],['Memoria anual 2026','PowerPoint y PDF','31 ene'],['Seguimiento por entidad','Excel','cada mes']].map((r,i)=>`<div class="row"><span><b>${r[0]}</b><br><span class="note">${r[1]} · vence ${r[2]}</span></span><button data-a="an-rep" data-i="${i}">Generar</button></div>`).join('')}
+   ${A.rep?`<div class="msg">✓ ${esc(A.rep)} generado con 6 objetivos, 22 indicadores y 467 tareas. Aviso enviado a las entidades responsables.</div>`:''}`;
+ }
+},
+{
+ key:'fx',co:'ind',name:'Voluntariado y actividades',color:'#e06a1f',url:'asociacion-ejemplo.org/voluntariado',
+ who:'Suite de apps para una asociación del tercer sector · 2026',
+ what:'Cuatro apps conectadas que sustituyen una hoja compartida que se rompía: actividades, registro de horas con PIN, inscripciones con aforo y lista de espera, pase de lista, «Mi área» con código por correo y cuadro de mando. Integradas en la web de la asociación, publicadas con GitHub Actions y con la base de voluntariado migrada al CRM.',
+ tech:'Apps Script · Google Sheets, Forms y Drive · Gmail · API JSON · WordPress/Elementor · GitHub Actions · CRM',
+ views:[['horas','Registro de horas con PIN'],['ins','Inscripción con aforo y lista de espera'],['flujos','Correos automáticos','Correos'],['lista','Pase de lista con totales automáticos'],['panel','Cuadro de mando de actividades'],['act','Alta y cierre de actividades','Actividades'],['mi','«Mi área» con código por correo','Mi área'],['gh','Publicación con GitHub Actions','GitHub'],['crm','Migración y conciliación con el CRM','CRM']],
+ render(v){
+  const F=S.fx;
+  if(['act','mi','gh','crm'].includes(v))return fxExtra(v);
+  if(v==='horas') return `<div class="g2"><div>
+   <h3>Registrar mis horas</h3><p class="note" style="margin-top:6px">Solo funciona el día y en el horario de la actividad.</p>
+   <label for="fdoc">Nº de documento</label><input id="fdoc" value="12345678Z">
+   <label for="fact">Actividad</label><select id="fact">${acts.map((a,i)=>`<option value="${i}">${esc(a.n)} · ${esc(a.d)}</option>`).join('')}</select>
+   <label for="fpin">PIN de la actividad</label><input id="fpin" placeholder="4 cifras" inputmode="numeric" maxlength="4">
+   <p class="note" style="margin-top:6px">Prueba con 4821 (taller de cocina) o un PIN incorrecto.</p>
+   <button class="go" data-a="fx-hrs">Registrar</button>${F.msg}</div>
+   <div class="box" style="text-align:center;align-self:start"><p class="note">Mis horas este año</p><p class="big" style="margin:10px 0">${F.hrs} h</p><p class="note">Mi área personal: acceso con código de 6 cifras por correo</p></div></div>`;
+  if(v==='ins') return `<h3>Inscribirse en una actividad</h3><p class="note" style="margin:6px 0 12px">Los datos se guardan una vez y no se repiten en próximas inscripciones.</p>
+   ${acts.map((a,i)=>{const p=Math.round(a.ins/a.af*100);return `<div class="row"><span><b>${esc(a.n)}</b><br><span class="note">${esc(a.d)} · ${a.ins}/${a.af} plazas</span></span><button data-a="fx-ins" data-i="${i}">${a.ins>=a.af?'Lista de espera':'Inscribirme'}</button><div class="trk"><i style="width:${Math.min(p,100)}%;background:${p>=100?'#c62828':p>=80?'#e8a400':'var(--a)'}"></i></div></div>`}).join('')}${F.insMsg}`;
+  if(v==='lista'){
+   const pres=vols.filter((_,i)=>F.lista[i]);const c=s=>pres.filter(p=>p[1]===s).length;
+   return `<div class="g2"><div><h3>Pase de lista · Taller de cocina</h3><div class="list" style="margin-top:10px">${vols.map((p,i)=>`<label><input type="checkbox" data-a="fx-chk" data-i="${i}" ${F.lista[i]?'checked':''}> ${esc(p[0])}</label>`).join('')}</div></div>
+   <div><div class="k"><div><strong>${pres.length}</strong><span>asistentes</span></div><div><strong>${c('M')}</strong><span>mujeres</span></div><div><strong>${c('H')}</strong><span>hombres</span></div><div><strong>${c('O')}</strong><span>otros</span></div></div><p class="note">Los totales se vuelcan solos en la ficha de la actividad para la memoria anual.</p></div></div>`;
+  }
+  const d={semana:[['L',2],['M',4],['X',3],['J',5],['V',6],['S',8],['D',1]],mes:[['S1',14],['S2',19],['S3',11],['S4',22]],trimestre:[['Oct',41],['Nov',58],['Dic',36]]}[F.per];
+  const mx=Math.max(...d.map(x=>x[1]));
+  return `<div class="seg">${['semana','mes','trimestre'].map(p=>`<button aria-pressed="${F.per===p}" data-a="fx-per" data-i="${p}">${p[0].toUpperCase()+p.slice(1)}</button>`).join('')}</div>
+   <div class="k"><div><strong>${d.reduce((s,x)=>s+x[1],0)}</strong><span>actividades</span></div><div><strong>${F.hrs+312}</strong><span>horas de voluntariado</span></div><div><strong>2</strong><span>avisos de aforo</span></div></div>
+   <h3>Actividades por ${F.per==='semana'?'día':F.per==='mes'?'semana':'mes'}</h3>${bars(d,mx)}`;
+ }
+},
+{
+ key:'pm',co:'ind',name:'App de restaurante',color:'#b8322a',url:'restaurante-ejemplo.mx/app',
+ who:'App de gestión para un restaurante en México · 2025–2026',
+ what:'Empezó como un formulario para pedir facturas. Hoy lleva todo lo administrativo: lectura del ticket con IA, facturas de clientes con la contadora conectada, portal «Mis facturas», reservas, cierre de caja diario, pagos y facturas de proveedores, compras de la semana y conciliación con el banco. Avisa por correo de cada cosa pendiente.',
+ tech:'Apps Script · Google Sheets, Drive y Gmail · IA (lectura del ticket y API de Claude) · CFDI (PDF y XML) · WhatsApp · PWA · GitHub Actions y clasp',
+ views:[['ia','Lectura del ticket con IA y respuestas','IA'],['fact','Solicitud de factura con la contadora conectada','Factura'],['mis','«Mis facturas» con código por correo','Mis facturas'],['res','Reservas','Reservas'],['caja','Cierre de caja con comisiones del terminal','Cierre'],['prov','Pagos, facturas de proveedores y compras','Proveedores'],['banco','Conciliación con el banco','Banco'],['flujos','Todos los correos automáticos','Correos']],
+ render(v){
+  const P=S.pm;
+  if(v==='ia')return pmIA();
+  if(v==='fact'){
+   const st=['Recibida: acuse al cliente','Aviso a la contadora','La app lee su correo y asigna el PDF y el XML','Enviada por correo'+(P.wa?' y WhatsApp':'')];
+   return `<div class="g2"><div><h3>Pedir mi factura</h3>
+    <label for="ptk">Nº de ticket</label><input id="ptk" value="1-50312">
+    <label for="prfc">RFC</label><input id="prfc" value="XAXX010101000">
+    <label for="puso">Uso del CFDI</label><select id="puso"><option>G03 · Gastos en general</option><option>S01 · Sin efectos fiscales</option></select>
+    <label style="display:flex;gap:10px;align-items:center"><input type="checkbox" id="pwa" style="width:22px;min-height:22px" ${P.wa?'checked':''}> Quiero recibirla también por WhatsApp</label>
+    <p class="note">Si el RFC ya existe, no se vuelven a pedir los datos fiscales.</p>
+    <button class="go" data-a="pm-fac">Solicitar factura</button></div>
+    <div class="box">${P.folio?`<p class="note">Solicitud</p><p class="big" style="font-size:34px">S-00${P.folio}</p>
+     <div style="display:grid;gap:6px;margin:12px 0">${st.map((s,i)=>`<span class="pill ${i<=P.step?'on':''}" style="padding:6px 12px">${i<=P.step?'✓ ':''}${s}</span>`).join('')}</div>
+     ${P.step<3?`<button data-a="pm-step">Simular siguiente paso</button>`:'<div class="msg">✓ Factura enviada con PDF y XML. También queda en «Mis facturas».</div>'}`
+     :`<p class="note">Rellena el formulario y verás el camino completo: el cliente pide, la contadora emite y la app reparte, sin que nadie copie nada.</p>`}</div></div>`;
+  }
+  if(v==='mis'){
+   if(P.mis===0) return `<div style="max-width:380px;margin:20px auto"><h3>Mis facturas</h3><p class="note" style="margin-top:6px">Entra con tu correo. Te mandamos un código que caduca en 15 minutos.</p>
+    <label for="pmail">Correo</label><input id="pmail" value="cliente@ejemplo.mx"><button class="go" style="width:100%" data-a="pm-code">Enviarme el código</button></div>`;
+   if(P.mis===1) return `<div style="max-width:380px;margin:20px auto"><h3>Escribe el código</h3><p class="note" style="margin-top:6px">En la demo el código es 482913.</p>
+    <label for="pcod">Código de 6 cifras</label><input id="pcod" inputmode="numeric" maxlength="6"><button class="go" style="width:100%" data-a="pm-in">Entrar</button>${P.misErr?'<div class="msg bad">Código incorrecto.</div>':''}</div>`;
+   return `${P.cons?'<div class="msg">✓ Constancia actualizada. El restaurante recibe un aviso con el cambio.</div>':`<div class="msg warn">Tu Constancia de Situación Fiscal tiene más de 6 meses. <button style="margin-left:8px;min-height:36px" data-a="pm-cons">Actualizarla</button></div>`}
+    <div style="margin-top:12px">${[['S-00598','1-48120','12/11/2026',845],['S-00607','1-48790','28/11/2026',1320.5],['S-00615','1-49102','06/12/2026',612]].map(f=>`<div class="row"><span><b>${f[0]}</b> · ticket ${f[1]}<br><span class="note">${f[2]} · $${eur(f[3])}</span></span><span style="display:flex;gap:6px"><span class="pill">PDF</span><span class="pill">XML</span></span></div>`).join('')}</div>`;
+  }
+  if(v==='res') return `<div class="g2"><div><h3>Reservar mesa</h3>
+    <label for="rnm">Nombre</label><input id="rnm" value="Familia Ramírez">
+    <label for="rpp">Personas</label><input id="rpp" type="number" value="6">
+    <label for="rwh">Día y hora</label><input id="rwh" value="Sáb 19/12, 14:30">
+    <label for="roc">Ocasión</label><select id="roc"><option>Comida familiar</option><option>Cumpleaños</option><option>Trabajo</option></select>
+    <button class="go" data-a="pm-res">Reservar</button></div>
+    <div><h3>Reservas</h3><p class="note" style="margin:4px 0 8px">Cada reserva nueva avisa por correo al restaurante.</p>${P.res.map((r,i)=>`<div class="row"><span><b>${esc(r[0])}</b> · ${esc(r[1])} personas<br><span class="note">${esc(r[2])} · ${esc(r[3])}</span></span>${r[4]?'<span class="pill on">Confirmada</span>':`<button data-a="pm-conf" data-i="${i}">Confirmar</button>`}</div>`).join('')}</div></div>`;
+  if(v==='caja'){
+   const d=num(P.deb),c=num(P.cre),com=d*.0157+c*.0187,iva=com*.16,lleg=d+c-com-iva,pag=P.pag.filter(p=>p[4]==='Pagado'&&p[5]).reduce((s,p)=>s+p[2],0),acum=38512.4+lleg-pag,b=num(P.saldo);
+   return `<div class="g2"><div><h3>Cierre de hoy</h3><p class="note" style="margin-top:4px">Al cierre llega un recordatorio por correo para hacerlo.</p>
+    <label for="pdb">Débito del terminal ($)</label><input id="pdb" data-c="deb" type="number" value="${esc(P.deb)}">
+    <label for="pcr">Crédito del terminal ($)</label><input id="pcr" data-c="cre" type="number" value="${esc(P.cre)}">
+    <label for="psl">Comprobar el saldo: lo que dice el banco ($)</label><input id="psl" data-c="saldo" type="number" placeholder="p. ej. ${Math.round(acum)}" value="${esc(P.saldo)}"></div>
+    <div class="box"><div class="row"><span>Total con tarjeta</span><b>$${eur(d+c)}</b></div>
+    <div class="row"><span>Comisión (débito 1,57 %, crédito 1,87 %) + IVA 16 %</span><b>−$${eur(com+iva)}</b></div>
+    <div class="row"><span><b>Llega a la cuenta</b></span><b style="font-size:22px;color:var(--a)">$${eur(lleg)}</b></div>
+    <div class="row"><span>Pagos a proveedores de hoy</span><b>−$${eur(pag)}</b></div>
+    <div class="row"><span><b>Saldo calculado de la tarjeta</b></span><b>$${eur(acum)}</b></div>
+    ${isNaN(b)||P.saldo===''?'':Math.abs(b-acum)<1?'<div class="msg">✓ El saldo cuadra con el banco.</div>':`<div class="msg bad">Diferencia de $${eur(b-acum)}. Revisa los movimientos en «Banco».</div>`}</div></div>`;
+  }
+  if(v==='prov'){
+   const pend=P.pag.filter(p=>p[4]==='Pendiente');
+   return `<div class="g2"><div><h3>Pagos a proveedores</h3><p class="note" style="margin:4px 0 8px">Los pide el personal y se avisa al responsable. Cada mañana llega un resumen de lo pendiente.</p>
+    ${P.pag.map((p,i)=>`<div class="row"><span><b>${p[0]}</b> · ${esc(p[1])}<br><span class="note">$${eur(p[2])} · ${esc(p[3])}</span></span>${p[4]==='Pendiente'?`<button data-a="pm-pay" data-i="${i}">Marcar pagado</button>`:'<span class="pill on">Pagado</span>'}</div>`).join('')}
+    <label for="pnp">Pedir un pago nuevo</label><div style="display:flex;gap:8px"><input id="pnp" value="Pescados del Golfo · 3600"><button data-a="pm-new" style="flex:none">Pedir</button></div>
+    <h3 style="margin-top:18px">Compras de la semana</h3><div class="list">${P.comp.map((c,i)=>`<label><input type="checkbox" data-a="pm-comp" data-i="${i}" ${c[1]?'checked':''}> ${esc(c[0])}</label>`).join('')}</div></div>
+    <div><h3>Facturas de proveedores</h3><p class="note" style="margin:4px 0 8px">La app comprueba si cada factura cuadra con un pago y envía cada noche las correctas a la contadora, con PDF y XML.</p>
+    ${facP.map(f=>{const p=P.pag.find(x=>x[0]===f[3]);const ok=p&&p[4]==='Pagado'&&Math.abs(p[2]-f[2])<1;return `<div class="row"><span><b>${esc(f[0])}</b> · ${f[1]}<br><span class="note">$${eur(f[2])}</span></span>${ok?`<span class="pill on">Cuadra con ${p[0]} → a la contadora</span>`:p?`<span class="pill">${p[0]} sin pagar aún</span>`:'<span class="pill" style="border-color:#c62828;color:#c62828">Sin pago registrado</span>'}</div>`}).join('')}
+    <p class="note" style="margin-top:8px">${pend.length===1?'1 pago pendiente':pend.length+' pagos pendientes'} en el resumen de mañana.</p></div></div>`;
+  }
+  return `<h3>Movimientos del banco</h3><p class="note" style="margin:4px 0 10px">La app lee los avisos del banco y empareja cada movimiento con un pago, un cierre o una reserva.</p>
+   ${mov.map((m,i)=>`<div class="row"><span><b>${esc(m[1])}</b><br><span class="note">${m[0]} · ${m[2]<0?'−':'+'}$${eur(Math.abs(m[2]))}</span></span>${P.conc?(m[3]?`<span class="pill on">✓ ${esc(m[3])}</span>`:'<span class="pill" style="border-color:#e8a400">Revisar</span>'):'<span class="pill">sin conciliar</span>'}</div>`).join('')}
+   ${P.conc?'<div class="msg warn">3 de 4 movimientos cuadrados. Un depósito de $190 no tiene pago ni cierre asociado: queda marcado para revisar.</div>':'<button class="go" data-a="pm-conc">Conciliar con el banco</button>'}`;
+ }
+},
+{
+ key:'bi',co:'cos',name:'Análisis de datos y dashboards',color:'#a77800',url:'portal-interno/dashboards',
+ who:'Grupo Cosmos XXI · 2026',
+ what:'Análisis estadístico de los autocontroles de calidad sobre cubos OLAP, con Python y R dentro de Power BI: gráficos de control, capacidad del proceso (Cp, Cpk), normalidad y atípicos. Además, los dashboards de planta como webs propias (Node.js o Flask, SQL Server y Chart.js) sobre los OLAP de SAP: OEE con datos de PLC en 11 pestañas, scrap y PPM, mantenimiento IATF, ventas frente a presupuesto, muros de calidad y una plataforma de compras con aprobaciones y firma integrada con SAP.',
+ tech:'Power BI · Python (pandas, statsmodels) · R · cubos OLAP · SQL Server · Node.js y Express · Flask · Chart.js · SAP (RFC)',
+ views:[['spc','Autocontroles: estadística SPC con Python y R','SPC'],['cat','Catálogo de dashboards','Catálogo'],['dash','Abrir un dashboard con filtros','Dashboard'],['flujos','Envíos y alertas automáticas','Correos']],
+ render(v,only){
+  const B=S.bi,LS=only?DBL.filter(d=>only.includes(d.id)):DBC;
+  if(v==='spc')return spc();
+  if(v==='cat'){const ar=['Todas',...new Set(DBC.map(d=>d.ar))];const l=DBC.filter(d=>B.ar==='Todas'||d.ar===B.ar);
+   return `<div class="seg">${ar.map(a=>`<button aria-pressed="${B.ar===a}" data-a="bi-ar" data-i="${esc(a)}">${esc(a)}</button>`).join('')}</div>
+   <div class="g2" style="grid-template-columns:repeat(auto-fit,minmax(180px,1fr))">${l.map(d=>`<button class="box" style="text-align:left;font-weight:400;display:block" data-a="bi-open" data-i="${d.id}"><span class="note">${esc(d.ar)} · ${esc(d.em)}</span><b style="display:block;margin:4px 0">${esc(d.n)}</b><span class="note">${esc(d.k.map(k=>k[0]).slice(0,3).join(' · '))}</span></button>`).join('')}</div>
+   <p class="note" style="margin-top:10px">${DBC.length} dashboards recreados con datos ficticios. Pulsa uno para abrirlo.</p>`;}
+  const c=LS.find(d=>d.id===B.cur)||LS[0];B.cur=c.id;const sel=B.f[c.id]||(B.f[c.id]=['Noviembre','Todas']),r=rng(sel.join('|')+c.id);
+  const ks=c.k.map(k=>{const val=k[1]*(.85+r()*.3),d=(r()*16-6);return [k[0],k[2](val),d,k[3]]});
+  const bs=c.b[1].map(l=>[l,Math.round(c.b[2]*(.4+r()*.6))]),mx=Math.max(...bs.map(x=>x[1]));
+  const ln=Array.from({length:12},(_,i)=>c.l[1]*(.75+r()*.3+i*.012));const lmx=Math.max(...ln),lmn=Math.min(...ln);
+  const pts=ln.map((y,i)=>`${(i/11*100).toFixed(1)},${(38-(y-lmn)/(lmx-lmn||1)*34).toFixed(1)}`).join(' ');
+  return `<div class="seg" style="align-items:center"><label for="bsd" style="margin:0;font-size:13px">Informe</label><select id="bsd" data-a="bi-sel" style="width:auto;min-height:38px;font-size:14px">${LS.map(d=>`<option value="${d.id}" ${d.id===c.id?'selected':''}>${esc(d.n)}</option>`).join('')}</select>
+   ${[['Mes',['Noviembre','Octubre','Septiembre']],[c.sl,['Todas',...c.so]]].map((s,si)=>`<label for="bs${si}" style="margin:0 0 0 6px;font-size:13px">${esc(s[0])}</label><select id="bs${si}" data-a="bi-sl" data-i="${si}" style="width:auto;min-height:38px;font-size:14px">${s[1].map(o=>`<option ${o===sel[si]?'selected':''}>${esc(o)}</option>`).join('')}</select>`).join('')}</div>
+   <div class="k">${ks.map(k=>`<div><span>${esc(k[0])}</span><strong>${k[1]}</strong><span style="color:${(k[2]>=0)===k[3]?'#1b8a4b':'#c62828'};font-weight:700">${k[2]>=0?'▲':'▼'} ${Math.abs(k[2]).toFixed(1)} % vs mes anterior</span></div>`).join('')}</div>
+   <div class="g2"><div class="box"><b>${esc(c.b[0])}</b>${bars(bs,mx)}</div>
+   <div class="box"><b>${esc(c.l[0])}</b><svg viewBox="0 0 100 40" preserveAspectRatio="none" style="width:100%;height:150px;margin-top:10px;overflow:visible"><polyline points="${pts}" fill="none" stroke="var(--a)" stroke-width="2" vector-effect="non-scaling-stroke"/></svg><div style="display:flex;justify-content:space-between" class="note"><span>Ene</span><span>Jun</span><span>Dic</span></div></div></div>
+   <p class="note" style="margin-top:10px">${esc(c.em)} · recreación con datos ficticios. Cambia los filtros y todo se recalcula.</p>`;
+ }
+},
+{
+ key:'hn',co:'hyd',name:'Digitalización EHS',color:'#2f6f3e',url:'planta-ejemplo/ehs',
+ who:'Prácticas como Analista de Riesgos EHS en Hydro-Navarra · 2023–2024',
+ what:'Proyecto para digitalizar la planta y eliminar el papel. Cualquier persona reporta una avería de un equipo (carretillas, grúas, puentes grúa) desde el móvil, mantenimiento la recibe por correo al momento y las revisiones de seguridad dejan de hacerse en papel.',
+ tech:'Formularios digitales · automatización de correos · Power BI para el reporte HSE',
+ views:[['inc','Reporte de incidencias a mantenimiento','Incidencia'],['rev','Revisión de seguridad antes de usar el equipo','Revisión'],['panel','Panel de incidencias y reporte HSE','Panel'],['dash','Dashboard EHS en Power BI','Power BI'],['flujos','Correos automáticos','Correos']],
+ render(v){
+  const H=S.hn;
+  if(v==='dash')return apps.find(a=>a.key==='bi').render('dash',['ehs','hrev']);
+  if(v==='inc') return `<div class="g2"><div><h3>Reportar una incidencia</h3><p class="note" style="margin-top:4px">Desde el móvil, en el momento. Sin parte en papel.</p>
+    <label for="heq">Equipo</label><select id="heq">${eqs.map(e=>`<option>${esc(e)}</option>`).join('')}</select>
+    <label for="hty">Tipo</label><select id="hty"><option>Avería</option><option>Fuga de aceite o fluido</option><option>Daño por golpe</option><option>Condición insegura</option></select>
+    <label for="hpr">Prioridad</label><select id="hpr"><option>Alta: equipo parado</option><option>Media</option><option>Baja</option></select>
+    <label for="hds">Qué ha pasado</label><input id="hds" value="La carretilla pierde aceite por el mástil">
+    <button class="go" data-a="hn-inc">Enviar a mantenimiento</button></div>
+    <div><h3>Incidencias abiertas</h3>${H.inc.map((x,i)=>`<div class="row"><span><b>${x[0]}</b> · ${esc(x[1])}<br><span class="note">${esc(x[2])} · ${esc(x[3])}</span></span>${x[4]<2?`<button data-a="hn-adv" data-i="${i}">${x[4]===0?'Mantenimiento la recibe':'Cerrar reparación'}</button>`:'<span class="pill on">Cerrada</span>'}<small>${['Abierta: aviso enviado a mantenimiento y EHS','En reparación','Reparada y comprobada']['012'.indexOf(String(x[4]))]}</small></div>`).join('')}</div></div>`;
+  if(v==='rev'){
+   const fail=chk.filter((c,i)=>H.rv[i]===false).length,done=chk.every((c,i)=>H.rv[i]!==undefined);
+   return `<h3>Revisión antes de usar · Carretilla 03</h3><p class="note" style="margin:4px 0 10px">Marca cada punto como correcto o con fallo.</p>
+    ${chk.map((c,i)=>`<div class="row"><span>${esc(c)}</span><span style="display:flex;gap:6px"><button style="min-height:38px;${H.rv[i]===true?'background:#1b8a4b;color:#fff;border-color:#1b8a4b':''}" data-a="hn-ok" data-i="${i}">Correcto</button><button style="min-height:38px;${H.rv[i]===false?'background:#c62828;color:#fff;border-color:#c62828':''}" data-a="hn-ko" data-i="${i}">Fallo</button></span></div>`).join('')}
+    ${done?`<button class="go" data-a="hn-rev">Guardar revisión</button>`:''}${H.rmsg}`;
+  }
+  const ab=H.inc.filter(x=>x[4]<2).length;
+  return `<div class="k"><div><strong>${ab}</strong><span>incidencias abiertas</span></div><div><strong>${H.inc.length-ab}</strong><span>cerradas este mes</span></div><div><strong>${H.revs}</strong><span>revisiones digitales</span></div><div><strong>0</strong><span>partes en papel</span></div></div>
+   <h3>Incidencias por tipo de equipo</h3>${bars([['Carretillas',7],['Grúas',3],['Puentes grúa',2],['Plataformas',1]],7)}
+   <p class="note" style="margin-top:8px">El reporte HSE se monta solo con estos datos: un 35 % menos de tiempo que con los partes en papel.</p>`;
+ }
+},
+{
+ key:'hub',co:'cos',name:'Hub de RRHH y Medio Ambiente',color:'#5a4fb0',url:'intranet/hubs',
+ who:'Proyectos en Grupo Cosmos XXI · 2026',
+ what:'Dos portales internos que reúnen en un solo sitio lo que estaba repartido en Excel, correos y carpetas: personas (organigrama, vacaciones, formación) y medio ambiente (residuos, consumos y CO₂, requisitos legales). En medio ambiente el objetivo es dejar de montar el informe no financiero (EINF) con unos 13 Excel sueltos: una sola fuente de datos que alimente a la vez los KPIs y los indicadores GRI de cada planta.',
+ tech:'HTML/JavaScript · SharePoint · Microsoft 365 · Power Automate · Power BI',
+ views:[['org','RRHH: organigrama','Organigrama'],['vac','RRHH: vacaciones con aprobación','Vacaciones'],['for','RRHH: formación y caducidades','Formación'],['iso','Medio ambiente: ISO 14001 por planta','ISO 14001'],['res','Medio ambiente: registro de residuos','Residuos'],['co2','Medio ambiente: consumos y CO₂','CO₂'],['leg','Medio ambiente: requisitos legales','Legal'],['flujos','Correos automáticos','Correos']],
+ render(v){
+  const U=S.hub;
+  if(v==='iso'){
+   const P=[['Planta A','ES','Multisitio',84,[4,4,3,4,3,4,3]],['Planta B','DE','Multisitio',79,[3,4,3,3,3,3,3]],['Planta C','ES','Multisitio',77,[3,3,3,4,3,3,3]],['Planta D','CZ','Ampliación',52,[2,2,2,2,2,1,2]],['Planta E','ES','Ampliación',47,[2,2,2,2,1,2,1]],['Planta F','HU','Sin certificar',24,[1,1,1,1,1,0,1]],['Planta G','US','Sin certificar',9,[1,0,0,1,0,0,0]]];
+   const hc=['#f6d5d5','#fbe3c9','#fff1b8','#d6ecd2','#9fd3a4'],sel=U.iso||'Todas',l=P.filter(p=>sel==='Todas'||p[2]===sel);
+   return `<div class="k"><div><strong>16</strong><span>plantas en el perímetro</span></div><div><strong>5 / 16</strong><span>certificadas ISO 14001</span></div><div><strong>58 %</strong><span>grado de implantación</span></div><div><strong>7</strong><span>tareas del plan de medición vencidas</span></div><div><strong>−4,1 %</strong><span>electricidad por pieza vs. 2025</span></div></div>
+   <div class="seg">${['Todas','Multisitio','Ampliación','Sin certificar'].map(x=>`<button aria-pressed="${sel===x}" data-a="hub-iso" data-i="${x}">${x}</button>`).join('')}</div>
+   <div class="g2"><div class="box"><b>Plantas y certificado</b>${l.map(p=>`<div class="row"><span><b>${p[0]}</b> <span class="note">${p[1]} · ${p[2]}</span></span><span style="display:flex;align-items:center;gap:8px;min-width:140px"><i style="display:block;height:8px;border-radius:4px;background:var(--a);width:${p[3]}px"></i><b>${p[3]} %</b></span></div>`).join('')}</div>
+   <div class="box"><b>Implantación por capítulo de la norma (0–4)</b><div style="display:grid;grid-template-columns:auto repeat(7,1fr);gap:3px;margin-top:10px;font-size:12px;text-align:center"><span></span>${['4','5','6','7','8','9','10'].map(c=>`<span class="note">Cap. ${c}</span>`).join('')}${l.map(p=>`<span class="note" style="text-align:left">${p[0]}</span>${p[4].map(x=>`<span style="background:${hc[x]};border-radius:4px;padding:6px 0;font-weight:700">${x}</span>`).join('')}`).join('')}</div><p class="note" style="margin-top:8px">0 no existe · 1 iniciado · 2 definido · 3 implantado · 4 eficaz</p></div></div>
+   <p class="note" style="margin-top:10px">Basado en la maqueta real del hub (ISO 14001 multiplanta); plantas y cifras ficticias.</p>`;}
+  if(v==='org'){const dp=[...new Set(ORG.map(o=>o[2]))];const l=ORG.filter(o=>U.dep==='Todos'||o[2]===U.dep);
+   return `<div class="seg">${['Todos',...dp].map(d=>`<button aria-pressed="${U.dep===d}" data-a="hub-dep" data-i="${esc(d)}">${esc(d)}</button>`).join('')}</div>
+   <div class="g2" style="grid-template-columns:repeat(auto-fit,minmax(170px,1fr))">${l.map(o=>`<div class="box" style="${o[3]?'border-color:var(--a)':''}"><div style="width:38px;height:38px;border-radius:50%;background:var(--a);color:#fff;display:grid;place-items:center;font-weight:800">${esc(o[0].split(' ').map(w=>w[0]).join('').slice(0,2))}</div><b style="display:block;margin-top:8px">${esc(o[0])}</b><span class="note">${esc(o[1])} · ${esc(o[2])}</span></div>`).join('')}</div>
+   <p class="note" style="margin-top:10px">Se actualiza solo desde Microsoft 365. Personas ficticias.</p>`;}
+  if(v==='vac') return `<div class="g2"><div><h3>Pedir vacaciones</h3><label for="hvd">Desde</label><input id="hvd" value="22/12/2026"><label for="hvh">Hasta</label><input id="hvh" value="02/01/2027"><label for="hvm">Motivo</label><select id="hvm"><option>Vacaciones</option><option>Asuntos propios</option><option>Formación</option></select><p class="note" style="margin-top:8px">Te quedan ${U.dias} días este año.</p><button class="go" data-a="hub-vac">Enviar a mi responsable</button></div>
+   <div><h3>Solicitudes</h3>${U.sol.map((x,i)=>`<div class="row"><span><b>${esc(x[0])}</b><br><span class="note">${esc(x[1])} · ${esc(x[2])}</span></span>${x[3]==='Pendiente'?`<span style="display:flex;gap:6px"><button data-a="hub-apr" data-i="${i}">Aprobar</button><button data-a="hub-rec" data-i="${i}">Rechazar</button></span>`:`<span class="pill ${x[3]==='Aprobada'?'on':''}">${x[3]}</span>`}</div>`).join('')}<p class="note" style="margin-top:8px">Haces de responsable: aprueba o rechaza y mira la bandeja.</p></div></div>`;
+  if(v==='for') return `<h3>Formación obligatoria</h3><p class="note" style="margin:4px 0 10px">Avisa 30 días antes de que caduque un curso.</p>${FOR.map(f=>{const st=f[2]<0?['Caducado','#c62828']:f[2]<=30?['Caduca en '+f[2]+' días','#e8a400']:['Al día','#1b8a4b'];return `<div class="row"><span><b>${esc(f[0])}</b> · ${esc(f[1])}</span><span class="pill" style="border-color:${st[1]};color:${st[1]}">${st[0]}</span></div>`}).join('')}<button class="go" data-a="hub-for">Enviar avisos de caducidad</button>`;
+  if(v==='res'){const tot=U.ret.reduce((s,x)=>s+x[2],0);
+   return `<div class="g2"><div><h3>Registrar retirada de residuos</h3><label for="hrt">Residuo</label><select id="hrt">${['Aceite usado','Virutas metálicas','Envases contaminados','Cartón y papel','Taladrina'].map(x=>`<option>${x}</option>`).join('')}</select><label for="hrk">Kilos</label><input id="hrk" type="number" value="350"><label for="hrg">Gestor autorizado</label><select id="hrg"><option>Gestor Residuos Norte</option><option>Reciclajes del Ebro</option></select><button class="go" data-a="hub-ret">Registrar y archivar el documento</button></div>
+   <div><div class="k"><div><strong>${n0(tot)} kg</strong><span>retirados este mes</span></div><div><strong>${U.ret.length}</strong><span>retiradas</span></div></div>${U.ret.slice(0,5).map(x=>`<div class="row"><span><b>${esc(x[0])}</b><br><span class="note">${esc(x[1])} · ${esc(x[3])}</span></span><b>${n0(x[2])} kg</b></div>`).join('')}</div></div>`;}
+  if(v==='co2'){const m=U.mes,f=[1,.92,1.08][['Noviembre','Octubre','Septiembre'].indexOf(m)],e=412000*f,g=96000*f,a=1850*f,co=e*.000259+g*.000182;
+   return `<div class="seg">${['Noviembre','Octubre','Septiembre'].map(x=>`<button aria-pressed="${m===x}" data-a="hub-mes" data-i="${x}">${x}</button>`).join('')}</div>
+   <div class="k"><div><strong>${n0(e)}</strong><span>kWh de electricidad</span></div><div><strong>${n0(g)}</strong><span>kWh de gas</span></div><div><strong>${n0(a)}</strong><span>m³ de agua</span></div><div><strong>${co.toFixed(1).replace('.',',')} t</strong><span>CO₂ alcance 1 y 2</span></div></div>
+   <h3>Emisiones por origen (t CO₂)</h3>${bars([['Electricidad',+(e*.000259).toFixed(1)],['Gas natural',+(g*.000182).toFixed(1)]],e*.000259)}<p class="note" style="margin-top:8px">Factores de emisión de ejemplo. El cálculo se rehace solo cada mes con las lecturas.</p>`;}
+  if(v==='leg') return `<h3>Autorizaciones y requisitos legales</h3><p class="note" style="margin:4px 0 10px">Cada requisito tiene responsable y fecha. Avisa 60 días antes del vencimiento.</p>${LEG.map((x,i)=>`<div class="row"><span><b>${esc(x[0])}</b><br><span class="note">Responsable: ${esc(x[1])} · vence ${esc(x[2])}</span></span>${U.leg[i]?'<span class="pill on">Renovación en marcha</span>':x[3]<=60?`<button data-a="hub-leg" data-i="${i}">Avisar al responsable</button>`:'<span class="pill">Al día</span>'}</div>`).join('')}`;
+ }
+},
+{
+ key:'tfm',co:'mas',name:'TFM: microbioma de la alfalfa',color:'#3f7d3a',url:'linux/qiime2/bardenas-alfalfa',
+ who:'Trabajo de fin de máster · Máster en Agrobiología Ambiental, UPNA · junio de 2024',
+ what:'«Effects of semiarid conditions on rhizosphere and soil microbiome composition in alfalfa plants». Muestreé alfalfa en tres parcelas de las Bardenas Reales (una de regadío y dos de secano), secuencié el gen 16S rRNA y analicé las comunidades de bacterias del suelo y de la rizosfera: QIIME 2 en Linux y estadística en R. Las bacterias que ayudan a la planta con la sequía (PGPR), como las Actinobacteria, aumentan donde hay menos agua.',
+ tech:'Linux (bash) · QIIME 2 (2023.5) · DADA2 · secuenciación 16S rRNA (Illumina) · R (microeco, vegan, ggVennDiagram) · ANOVA y LSD de Fisher · PERMANOVA · ANOSIM · ANCOM',
+ views:[['dis','Diseño del muestreo y del experimento','Diseño'],['qiime','Pipeline de QIIME 2 en Linux','Pipeline'],['mic','Microbioma: suelo frente a rizosfera','Microbioma'],['est','Estadística: PERMANOVA, ANOSIM y ANCOM','Estadística']],
+ render(v){
+  const T=S.tfm;
+  if(v==='dis'){
+   const pc=[['Regadío','15,1 ± 0,2 a','29,92 ± 4,48 a','8,16','214,7 b'],['Secano 1','9,1 ± 0,2 b','28,26 ± 1,29 b','8,14','188,9 c'],['Secano 2','16,0 ± 0,2 a','26,82 ± 2,47 b','8,14','231,3 a']];
+   return `<p class="note" style="margin-bottom:8px">Bardenas Reales (Navarra): clima mediterráneo semiárido, 427,5 mm de lluvia al año. Pregunta: ¿cambia el agua disponible las bacterias que la alfalfa recluta en su rizosfera?</p>
+   <div class="g2"><div class="box"><b>Diseño</b><div style="display:grid;grid-template-columns:auto repeat(2,1fr);gap:6px;margin-top:10px;align-items:center;text-align:center;font-size:13px"><span></span><b class="note">Suelo</b><b class="note">Rizosfera</b>${['Regadío','Secano 1','Secano 2'].map((p,i)=>`<span class="note" style="text-align:left">${p}</span>${[0,1].map(c=>`<div style="background:${c?'#3f7d3a':'#c9a227'};color:${c?'#fff':'#101418'};border-radius:8px;padding:8px 4px;font-weight:700">5 réplicas</div>`).join('')}`).join('')}</div>
+    <p class="note" style="margin-top:10px">3 parcelas × 2 comunidades × 5 réplicas. Muestras a 60–80 cm con excavadora, unas 5–10 plantas por muestra, en frío hasta el laboratorio de la UPNA.</p></div>
+   <div class="box"><b>Suelo de cada parcela (ANOVA y LSD de Fisher)</b><div style="overflow-x:auto"><table style="width:100%;font-size:13px;margin-top:8px;border-collapse:collapse"><tr class="note"><th style="text-align:left">Parcela</th><th>Agua (%)</th><th>M. orgánica (%)</th><th>pH</th><th>CE (µS/cm)</th></tr>${pc.map(r=>`<tr style="border-top:1px solid var(--ln)"><td><b>${r[0]}</b></td>${r.slice(1).map(x=>`<td style="text-align:center;padding:6px 2px">${x}</td>`).join('')}</tr>`).join('')}</table></div><small class="note">Letras distintas = diferencias significativas (p ≤ 0,05). El Secano 1 es el más seco.</small></div></div>`;}
+  if(v==='qiime'){
+   const st=[
+    ['Importar las secuencias','qiime tools import --type \'SampleData[PairedEndSequencesWithQuality]\' --input-path manifest.tsv --output-path demux.qza','Lecturas pareadas de Illumina importadas como artefacto .qza'],
+    ['Revisar la calidad','qiime demux summarize --i-data demux.qza --o-visualization demux.qzv','Calidad revisada para decidir dónde cortar'],
+    ['Limpiar con DADA2','qiime dada2 denoise-paired --i-demultiplexed-seqs demux.qza --p-trunc-len-f 250 --p-trunc-len-r 250 --o-table table.qza --o-representative-sequences rep-seqs.qza','Lecturas unidas, sin ruido ni quimeras: 2.654 variantes (ASV)'],
+    ['Árbol filogenético','qiime phylogeny align-to-tree-mafft-fasttree --i-sequences rep-seqs.qza --o-rooted-tree rooted-tree.qza','Árbol con raíz para la diversidad filogenética'],
+    ['Asignar la taxonomía','qiime feature-classifier classify-sklearn --i-reads rep-seqs.qza --o-classification taxonomy.qza','25 filos identificados'],
+    ['Abundancia diferencial','qiime composition ancom --i-table table.qza --m-metadata-column Treatment','ASV que cambian entre suelo y rizosfera (W > 100)'],
+    ['Exportar a R','qiime tools export --input-path table.qza --output-path para_R/ && Rscript analisis.R','microeco, vegan y ggplot2 en R 4.3.1']];
+   const n=T.step;
+   return `<p class="note" style="margin-bottom:8px">Así procesé las secuencias del gen 16S rRNA con QIIME 2 (versión 2023.5), paso a paso desde la terminal de Linux.</p>
+   <div style="background:#101418;color:#d7e3d4;border-radius:12px;padding:14px;font:13px/1.55 ui-monospace,Menlo,Consolas,monospace;overflow-x:auto;min-height:220px">
+   <div style="color:#8bbf5a">brenda@linux:~/tfm-alfalfa$ conda activate qiime2-2023.5</div>
+   ${st.slice(0,n).map((x,i)=>`<div style="margin-top:10px;color:#9aa5a0"># ${i+1}. ${esc(x[0])}</div><div style="white-space:pre-wrap;word-break:break-all"><span style="color:#8bbf5a">$</span> ${esc(x[1])}</div><div style="color:#ffd84a">✓ ${esc(x[2])}</div>`).join('')}
+   ${n<st.length?`<div style="margin-top:10px;color:#9aa5a0"># Siguiente: ${esc(st[n][0])}</div>`:'<div style="margin-top:10px;color:#8bbf5a">Pipeline completo. Pasa a «Microbioma» y «Estadística» para ver los resultados.</div>'}</div>
+   <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px">${n<st.length?`<button class="go" data-a="tfm-run">Ejecutar el paso ${n+1}: ${esc(st[n][0])}</button><button data-a="tfm-all">Ejecutar todo</button>`:'<button class="ghost" data-a="tfm-reset">Volver a empezar</button>'}</div>`;}
+  if(v==='mic'){
+   const tx=[['Proteobacteria','#3f7d3a'],['Actinobacteria','#c9a227'],['Bacteroidetes','#8bbf5a'],['Acidobacteria','#7a5c3e'],['Crenarchaeota','#5b8fb9'],['Otros','#b9c1b5']];
+   const D={'Regadío':{s:[39.7,16.3,7.2,11.4,4.9],r:[50.1,7.1,14.5,7.6,3.1],a:[829,6.19,737,5.96]},'Secano 1':{s:[26.7,42.2,2.2,8.5,6.5],r:[42.1,17.7,12.6,9.5,4.1],a:[518,5.68,629,5.93]},'Secano 2':{s:[45.3,17.4,10.1,4.3,1.8],r:[44.7,22.5,9.2,4.8,4.8],a:[567,5.44,440,5.52]}};
+   const c=T.com||'s',bar=v=>{const o=[...v,Math.max(0,100-v.reduce((a,b)=>a+b,0))];return `<div style="display:flex;height:24px;border-radius:6px;overflow:hidden;margin-top:4px">${o.map((f,j)=>`<i title="${tx[j][0]} ${f.toFixed(1)} %" style="width:${f}%;background:${tx[j][1]}"></i>`).join('')}</div>`};
+   return `<div class="seg"><button aria-pressed="${c==='s'}" data-a="tfm-com" data-i="s">Suelo</button><button aria-pressed="${c==='r'}" data-a="tfm-com" data-i="r">Rizosfera</button></div>
+   <div class="g2"><div class="box"><b>Abundancia relativa por filo (${c==='s'?'suelo':'rizosfera'})</b>${Object.entries(D).map(([p,d])=>`<div style="margin-top:12px"><span class="note">${p} · Actinobacteria ${String(d[c][1]).replace('.',',')} %</span>${bar(d[c])}</div>`).join('')}
+    <div style="display:flex;flex-wrap:wrap;gap:6px 12px;margin-top:12px" class="note">${tx.map(x=>`<span><i style="display:inline-block;width:10px;height:10px;border-radius:2px;background:${x[1]};margin-right:4px"></i>${x[0]}</span>`).join('')}</div></div>
+   <div class="box"><b>Diversidad alfa (media por grupo)</b>${Object.entries(D).map(([p,d])=>`<div class="row"><span>${p}</span><b>${c==='s'?d.a[0]:d.a[2]} ASV · Shannon ${String(c==='s'?d.a[1]:d.a[3]).replace('.',',')}</b></div>`).join('')}
+    <p class="note" style="margin-top:8px">${c==='s'?'En el suelo del Secano 1, el más seco (9,1 % de agua), las Actinobacteria llegan al 42 %: son PGPR que ayudan a la planta a aguantar la sequía.':'La rizosfera recluta sobre todo Proteobacteria y Bacteroidetes, como ya se ha descrito en alfalfa. Con menos agua suben las Actinobacteria.'}</p></div></div>
+   <p class="note" style="margin-top:10px">Datos reales del TFM (medias de las réplicas secuenciadas).</p>`;}
+  return `<div class="g2"><div class="box"><b>PERMANOVA (adonis2, Bray-Curtis, 999 permutaciones)</b><div style="overflow-x:auto"><table style="width:100%;font-size:13px;margin-top:8px;border-collapse:collapse"><tr class="note"><th style="text-align:left">Factor</th><th>gl</th><th>R²</th><th>F</th><th>p</th></tr>${[['Comunidad (suelo / rizosfera)','1','0,092','3,26','0,004 **'],['Tratamiento (regadío / secano)','2','0,231','4,11','0,001 ***'],['Residuo','24','0,677','','']].map(r=>`<tr style="border-top:1px solid var(--ln)">${r.map((x,i)=>`<td style="padding:6px 2px;${i?'text-align:center':''}">${x}</td>`).join('')}</tr>`).join('')}</table></div><small class="note">El agua explica el 23 % de las diferencias entre comunidades; ser suelo o rizosfera, el 9 %.</small></div>
+   <div class="box"><b>ANOSIM y ANCOM</b><div class="row"><span>Suelo vs rizosfera</span><b>R = 0,13 · p = 0,022</b></div><div class="row"><span>Regadío vs Secano 1</span><b>R = 0,55 · p = 0,001</b></div><div class="row"><span>Regadío vs Secano 2</span><b>R = 0,52 · p = 0,001</b></div><div class="row"><span>Secano 1 vs Secano 2</span><b>R = 0,08 · p = 0,157 (n. s.)</b></div><div class="row"><span>ASV distintas entre suelo y rizosfera (ANCOM, W &gt; 100)</span><b>Regadío 50 · Secano 1: 2 · Secano 2: 35</b></div></div></div>
+   <p class="note" style="margin-top:10px">Resultados reales del TFM, calculados en R. Conclusión: el regadío se separa claramente de los dos secanos, que se parecen entre sí.</p>`;
+ }
+},
+{
+ key:'pa',co:'gra',name:'Reporting y automatización',color:'#0f6cbd',url:'empresa.sharepoint.com/reporting',
+ who:'Granja Los Alecos · Analista de Datos Power BI · 2024–2026',
+ what:'Cuadros de mando para dirección e informes paginados (.rdl) que se generan y se envían solos: facturas a proveedores con una sola plantilla y PIN de control, e informes en PDF dentro de Teams sin licencias Premium. Resultado: un 40 % menos de tiempo de reporting.',
+ tech:'Power BI · Power BI Report Builder (.rdl) · Power Automate · Power Apps en Teams · SharePoint · Python · IA',
+ views:[['lic','Cómo lo hicimos sin licencias Premium','Sin licencias'],['gdash','Dashboards: producción, compras y pruebas','Dashboards'],['doe','Diseño de experimentos','DoE'],['rdl','Informes paginados (.rdl)','Paginados'],['fact','Facturas a proveedores automáticas','Facturas'],['teams','Informes en Teams sin licencias Premium','Teams'],['pafl','Todos mis flujos de Power Automate','Flujos'],['flujos','Correos automáticos','Correos']],
+ render(v){
+  const P=S.pa;
+  if(v==='pafl')return paFlows();
+  if(v==='doe'){
+   const Dz=S.doe,r=rng('doe'+Dz.seed),base=100,eA=Dz.ea,eB=Dz.eb,eAB=Dz.eab;
+   const cells=[['Estándar','Baja',0,0],['Estándar','Alta',0,1],['Nueva','Baja',1,0],['Nueva','Alta',1,1]].map(c=>{const mu=base+eA*c[2]+eB*c[3]+eAB*c[2]*c[3];const ys=Array.from({length:4},()=>mu+(r()-.5)*8);return [...c,ys,ys.reduce((a,b)=>a+b,0)/4]});
+   const all=cells.flatMap(c=>c[4]),gm=all.reduce((a,b)=>a+b,0)/16;
+   const mA=[0,1].map(a=>cells.filter(c=>c[2]===a).flatMap(c=>c[4])).map(x=>x.reduce((p,q)=>p+q,0)/x.length),mB=[0,1].map(b=>cells.filter(c=>c[3]===b).flatMap(c=>c[4])).map(x=>x.reduce((p,q)=>p+q,0)/x.length);
+   const ssA=8*mA.reduce((s,m)=>s+(m-gm)**2,0),ssB=8*mB.reduce((s,m)=>s+(m-gm)**2,0),ssC=4*cells.reduce((s,c)=>s+(c[5]-gm)**2,0),ssAB=Math.max(0,ssC-ssA-ssB);
+   const ssE=cells.reduce((s,c)=>s+c[4].reduce((t,y)=>t+(y-c[5])**2,0),0),msE=ssE/12;
+   const row=(n,ss)=>{const F=ss/msE,p=F>9.33?'p < 0,01':F>4.75?'p < 0,05':'no significativo';return `<div class="row"><span>${n}</span><b>F = ${F.toFixed(1).replace('.',',')} · ${p}</b></div>`};
+   const lo=Math.min(...cells.map(c=>c[5]))-4,hi=Math.max(...cells.map(c=>c[5]))+4,y=v=>(36-(v-lo)/(hi-lo)*32).toFixed(1);
+   const ln=[0,1].map(b=>cells.filter(c=>c[3]===b));
+   return `<p class="note" style="margin-bottom:8px">Diseño factorial 2×2 con 4 réplicas: ¿mejora el rendimiento con la nueva formulación, con la dosis alta o con las dos a la vez? Mueve los efectos y mira cómo cambia el ANOVA.</p>
+   <div class="g2" style="grid-template-columns:repeat(auto-fit,minmax(170px,1fr))">${[['ea','Efecto de la formulación'],['eb','Efecto de la dosis'],['eab','Interacción']].map(x=>`<label class="note">${x[1]}: <b>${Dz[x[0]]>0?'+':''}${Dz[x[0]]}</b><input type="range" min="-6" max="12" step="1" value="${Dz[x[0]]}" data-r="doe" data-i="${x[0]}" id="doe-${x[0]}" style="width:100%"></label>`).join('')}</div>
+   <div class="g2" style="margin-top:12px"><div class="box"><b>Gráfico de interacción (medias)</b><svg viewBox="0 0 100 40" style="width:100%;height:170px;margin-top:8px;overflow:visible">${ln.map((l,i)=>`<polyline points="20,${y(l[0][5])} 80,${y(l[1][5])}" fill="none" stroke="${i?'var(--a)':'#8a96a3'}" stroke-width="2.5" vector-effect="non-scaling-stroke"/>${l.map((c,j)=>`<circle cx="${20+j*60}" cy="${y(c[5])}" r="1.6" fill="${i?'var(--a)':'#8a96a3'}"/>`).join('')}`).join('')}</svg>
+    <div style="display:flex;justify-content:space-between" class="note"><span>Formulación estándar</span><span>Nueva</span></div><div class="note" style="margin-top:6px"><span style="color:#8a96a3">●</span> Dosis baja &nbsp; <span style="color:var(--a)">●</span> Dosis alta · líneas no paralelas = hay interacción</div></div>
+    <div class="box"><b>ANOVA de dos factores</b>${row('Formulación',ssA)}${row('Dosis',ssB)}${row('Formulación × dosis',ssAB)}<div class="row"><span>Mejor combinación</span><b style="color:var(--a)">${cells.reduce((a,c)=>c[5]>a[5]?c:a)[0]} + dosis ${cells.reduce((a,c)=>c[5]>a[5]?c:a)[1].toLowerCase()}</b></div><small class="note">Gran media ${gm.toFixed(1).replace('.',',')} · error cuadrático medio ${msE.toFixed(1).replace('.',',')} · 16 pruebas</small></div></div>
+   <button data-a="doe-new" style="margin-top:12px">Repetir las pruebas</button><p class="note" style="margin-top:10px">Recreación con datos ficticios para enseñar el método.</p>`;
+  }
+  if(v==='lic'){
+   const u=P.us||40,stp=[['Report Builder','Diseño del informe paginado (.rdl)','gratuito'],['Power Automate','Genera el PDF y lo guarda en SharePoint','incluido en M365'],['SharePoint','Biblioteca con todos los informes','incluido en M365'],['Power Apps en Teams','Cada persona abre sus informes en Teams','incluido en M365']];
+   return `<div style="display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-bottom:14px"><span style="display:inline-flex;align-items:center;gap:8px;background:#ffd84a;color:#101418;font-weight:800;padding:10px 16px;border-radius:999px;font-size:16px;transform:rotate(-2deg)">★ Sin licencias Premium ni Pro</span><span class="note">Lo que hace diferente a este proyecto</span></div>
+   <div class="g2" style="grid-template-columns:repeat(auto-fit,minmax(200px,1fr))">
+    <div class="box"><b>El reto</b><p class="note" style="margin-top:6px">Dirección y planta necesitaban informes cada mes, pero la empresa no tenía licencias Premium ni Pro de Power BI para compartirlos ni para generar informes paginados en la nube.</p></div>
+    <div class="box"><b>La solución</b><p class="note" style="margin-top:6px">Usamos solo lo que ya venía con Microsoft 365: el informe se diseña en Report Builder, Power Automate crea el PDF y Power Apps lo muestra dentro de Teams.</p></div>
+    <div class="box"><b>El resultado</b><p class="note" style="margin-top:6px">Informes automáticos para toda la plantilla, sin coste extra de licencias y con un 40 % menos de tiempo de reporting.</p></div></div>
+   <div class="box" style="margin-top:14px"><b>Cómo encaja todo</b><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-top:10px">${stp.map((x,i)=>`<div style="border:1px solid var(--ln);border-radius:10px;padding:10px;background:var(--card)"><b style="font-size:14px">${i+1}. ${x[0]}${i<3?' →':''}</b><div class="note">${x[1]}</div><span class="pill on" style="margin-top:6px;display:inline-block">${x[2]}</span></div>`).join('')}</div></div>
+   <div class="box" style="margin-top:14px"><b>Calcula lo que se evita</b><label class="note" style="display:block;margin-top:8px">Personas que reciben informes: <b>${u}</b><input type="range" min="5" max="200" step="5" value="${u}" data-r="pa-us" id="pa-us" style="width:100%"></label>
+    <div class="k" style="margin:10px 0 0"><div><strong>${u}</strong><span>licencias de Power BI que no hizo falta comprar</span></div><div><strong>0 €</strong><span>de coste extra en licencias</span></div><div><strong>−40 %</strong><span>tiempo de reporting</span></div></div></div>`;
+  }
+  if(v==='gdash')return apps.find(a=>a.key==='bi').render('dash',['granja','gcomp','gprue','gcomp2','gstk','glot','gjam','gpgan','gliq']);
+  if(v==='rdl')return rdl();
+  if(v==='fact'){
+   const tot=pv.reduce((s,p)=>s+p[1],0);
+   return `<div class="k"><div><strong>${pv.length}</strong><span>proveedores este mes</span></div><div><strong>${eur(tot)} €</strong><span>a facturar</span></div><div><strong>${P.inv}/${pv.length}</strong><span>facturas generadas</span></div></div>
+   <p class="note" style="margin-bottom:8px">Una sola plantilla corporativa convertida en informe paginado. Power Automate genera cada PDF con su número y un PIN de control, y lo envía al proveedor.</p>
+   ${pv.map((p,i)=>`<div class="row"><span><b>${esc(p[0])}</b><br><span class="note">${eur(p[1])} € · ${esc(p[2])}</span></span>${i<P.inv?`<span class="pill on">FAC-2026-${String(118+i).padStart(4,'0')} · PIN ${pins[i]} · enviada</span>`:'<span class="pill">pendiente</span>'}</div>`).join('')}
+   ${P.inv<pv.length?'<button class="go" data-a="pa-gen">Ejecutar el flujo de facturación</button>':`<div class="msg">✓ ${pv.length} facturas en PDF, numeradas y enviadas por correo. Reporte mensual de facturas emitidas actualizado.</div><button class="ghost" style="margin-top:10px" data-a="pa-reset">Reiniciar</button>`}`;
+  }
+  if(v==='teams'){
+   const r=reps2.find(x=>x[0]===P.rep);
+   return `<div style="display:grid;grid-template-columns:minmax(0,170px) minmax(0,1fr);gap:14px">
+    <div style="background:var(--soft);border-radius:12px;padding:10px;display:grid;gap:6px;align-content:start"><b style="font-size:14px">Mis informes</b>${reps2.map(x=>`<button style="text-align:left;font-size:14px;min-height:40px;${x[0]===P.rep?'border-color:var(--a)':''}" data-a="pa-rep" data-i="${esc(x[0])}">${esc(x[0])}</button>`).join('')}</div>
+    <div class="box">${r?`<p class="note">Informe paginado · PDF generado por Power Automate el 1 de diciembre</p><h3 style="margin:6px 0 10px">${esc(r[0])}</h3>
+     <div style="border:1px solid var(--ln);border-radius:8px;padding:14px;background:var(--card)"><div style="height:10px;width:40%;background:var(--a);border-radius:4px"></div>${[90,75,82,60,88].map(w=>`<div style="height:8px;width:${w}%;background:var(--soft);border-radius:4px;margin-top:10px"></div>`).join('')}<p class="note" style="margin-top:12px">${esc(r[1])}</p></div>
+     <button class="go" data-a="pa-dl">Descargar PDF</button>${P.dl?'<div class="msg">✓ Descargado (en la demo no se baja ningún archivo).</div>':''}`:'<p class="note">Elige un informe a la izquierda. Cada persona ve solo los suyos, desde Teams, sin licencia Premium.</p>'}</div></div>
+    <p class="note" style="margin-top:10px">Reporting automatizado de principio a fin: generación, guardado y distribución sin pasos manuales.</p>`;
+  }
+  const st=[['SharePoint','Llegan los documentos a la carpeta'],['Python','Extrae los datos de cada archivo'],['Excel','Rellena la plantilla con el formato fijado'],['PDF','Convierte el Excel en documento final'],['IA','Lee el PDF y redacta el resumen']];
+  return `<p class="note" style="margin-bottom:10px">Power Automate orquesta todo el proceso. Pulsa para subir tres documentos de ejemplo.</p>
+   <div class="steps">${st.map((s,i)=>`<span class="${i<=P.flow?'done':''}">${s[0]}</span>`).join('')}</div>
+   ${P.flow>=0?`<p style="font-weight:600">${esc(st[Math.min(P.flow,4)][1])}${P.flow<4?'…':''}</p>`:''}
+   ${P.flow>=4?`<div class="box" style="margin-top:12px"><b>Resumen generado por la IA</b><p style="margin-top:6px">Tres partes de inspección de noviembre. 42 puntos revisados, 39 conformes. Hay 3 incidencias leves en la planta 2 (señalización y orden), con fecha de cierre el 20 de diciembre. No hay incidencias graves.</p></div>`:''}
+   <button class="go" data-a="pa-flow" ${P.flow>=0&&P.flow<4?'disabled':''}>${P.flow>=4?'Repetir con otros documentos':'Subir documentos'}</button>`;
+ }
+},
+{
+ key:'ck',co:'cos',name:'Agentes de IA',color:'#0f7c8c',url:'portal-interno/agentes',
+ who:'Proyectos en Grupo Cosmos XXI · 2026',
+ what:'Agentes que trabajan para el equipo: uno entrevista a cada persona y detecta tareas que se pueden automatizar, otro responde sobre indicadores, y los informes se publican como dashboards web.',
+ tech:'API de Claude con tool use · Copilot Studio · Power BI · HTML/JavaScript · Python/OCR · SharePoint',
+ views:[['radar','Agente Radar: entrevista','Entrevista'],['backlog','Agente Radar: panel de administración','Backlog'],['chat','Agente de KPI conversacional','KPI'],['docs','Flujo documental con Python e IA','Flujo'],['hub','Dashboards web fuera de Power BI','Dashboards'],['otros','Otros agentes y herramientas','Otros']],
+ render(v){
+  const C=S.ck,R=S.rd;
+  if(v==='docs')return apps.find(a=>a.key==='pa').render('docs');
+  if(v==='radar'){
+   const done=R.step>=RQ.length;
+   return `<p class="note" style="margin-bottom:10px">El agente entrevista a cada persona sobre su día a día. Solo registra una necesidad cuando tiene datos suficientes, con un esquema fijo.</p>
+   <div class="chat" id="chat">${R.log.map(m=>`<div class="bub ${m[0]}">${m[1]}</div>`).join('')}</div>
+   ${done?`<div class="msg">✓ Necesidad registrada: «Copiar pedidos del correo al ERP», 5 h a la semana. Puedes verla en el panel de administración.</div><button class="ghost" style="margin-top:10px" data-a="rd-reset">Empezar otra entrevista</button>`:`<div class="sug">${RQ[R.step].o.map((o,i)=>`<button data-a="rd-ans" data-i="${i}">${esc(o)}</button>`).join('')}</div>`}`;
+  }
+  if(v==='backlog'){
+   const l=fichas.concat(R.step>=RQ.length?[['Copiar pedidos del correo al ERP','Compras',5,'Alta','Flujo de Power Automate que lee el pedido adjunto, extrae líneas con IA y crea el borrador en el ERP para revisar.']]:[]);
+   const ar=['Todas',...new Set(l.map(f=>f[1]))];const fl=l.filter(f=>R.area==='Todas'||f[1]===R.area);
+   return `<div class="seg">${ar.map(a=>`<button aria-pressed="${R.area===a}" data-a="rd-area" data-i="${esc(a)}">${esc(a)}</button>`).join('')}</div>
+   ${fl.map(f=>`<div class="row"><span><b>${esc(f[0])}</b><br><span class="note">${esc(f[1])} · ${f[2]} h/semana</span></span><span class="pill ${f[3]==='Alta'?'on':''}">Prioridad ${f[3].toLowerCase()}</span><small>Propuesta del agente: ${esc(f[4])}</small></div>`).join('')}
+   <p class="note" style="margin-top:10px">La persona entrevistada nunca ve prioridades ni propuestas. El agente no crea tickets ni toca sistemas: sirve para decidir.</p>`;
+  }
+  if(v==='chat') return `<div class="chat" id="chat">${C.chat.map(m=>`<div class="bub ${m[0]}">${m[1]}</div>`).join('')}</div>
+   <div class="sug">${Object.keys(QA).map(q=>`<button data-a="ck-q" data-i="${esc(q)}">${esc(q)}</button>`).join('')}</div>`;
+  const reps=[['Producción mensual','Operaciones',92],['Consumo energético','Medio ambiente',78],['Residuos por planta','Medio ambiente',85],['Absentismo','Personas',96],['Compras por proveedor','Compras',88],['Plazos de entrega','Operaciones',81]];
+  if(v==='hub'){const ar=['Todas',...new Set(reps.map(r=>r[1]))];const l=reps.filter(r=>C.area==='Todas'||r[1]===C.area);
+   return `<p class="note" style="margin-bottom:10px">Power BI para modelar y analizar; una web en HTML para distribuir y consultar, sin entrar en Power BI.</p><div class="seg">${ar.map(a=>`<button aria-pressed="${C.area===a}" data-a="ck-area" data-i="${esc(a)}">${esc(a)}</button>`).join('')}</div>
+   ${l.map(r=>`<div class="row"><span><b>${esc(r[0])}</b><br><span class="note">${esc(r[1])} · actualizado hoy, 7:00</span></span><span class="pill">cumplimiento ${r[2]}%</span>${trk(r[2])}</div>`).join('')}`;}
+  return `<div class="g2">${[['Agente 3DExperience','Subes el PDF de proyectos de 3DEXPERIENCE y el CSV de tareas: la IA de Claude lee el PDF (aunque sea imagen), cruza cada proyecto con sus tareas, calcula el estado por días de retraso (en plan, retraso, retraso crítico) y genera el informe Excel listo para descargar. Antes era un agente de Copilot Studio; ahora es una web en Node.'],['Corrector PDF','App local en Python para Calidad: sube los informes de medición en PDF y la app revisa cada tabla contra su tolerancia y corrige el color de la cabecera (verde cumple, rojo no cumple), sin tocar nada más y sin que el PDF salga del equipo.'],['Agente KPI','Chat dentro del cuadro de KPIs que responde en lenguaje natural («¿qué planta va peor este año?») con tool use de Claude sobre los datos reales: nunca inventa cifras.']].map(x=>`<div class="box"><b>${x[0]}</b><p class="note" style="margin-top:6px">${x[1]}</p></div>`).join('')}</div>`;
+ }
+}
+];
+const pv=[['Transportes Arga SL',4820.5,'portes de noviembre'],['Mantenimientos Ultzama',2310,'revisión de equipos'],['Limpiezas Bidasoa',1475.25,'servicio mensual'],['Suministros Ebro Norte',3960.8,'material de oficina']];
+const pins=['7Q4K','M29X','B8T3','R5WD'];
+const reps2=[['Cierre mensual de planta','Producción, consumos y desviaciones de noviembre por línea.'],['Informe de calidad','No conformidades abiertas y cerradas, por cliente.'],['Seguimiento de pedidos','Pedidos en curso con fecha prevista de entrega.']];
+const RQ=[
+ {q:'Hola, gracias por tu tiempo. ¿Qué tarea repites más a lo largo de la semana?',o:['Paso pedidos del correo al ERP','Preparo el informe de turnos','Reviso albaranes a mano']},
+ {q:'Entendido. ¿Cuánto tiempo te lleva a la semana, más o menos?',o:['Menos de 1 hora','Unas 5 horas','Más de 10 horas']},
+ {q:'¿De dónde sacas los datos y dónde los acabas metiendo?',o:['PDF adjunto en el correo → ERP','Excel compartido → correo','Papel → Excel']},
+ {q:'Última pregunta: ¿qué pasa si hay un error al copiarlo?',o:['Se sirve mal el pedido','Hay que rehacer el informe','Nadie se entera hasta fin de mes']}
+];
+const fichas=[['Conciliar albaranes con facturas','Administración',6,'Alta','Comparar líneas de albarán y factura con Python y avisar solo de las diferencias.'],['Informe semanal de turnos','Producción',3,'Media','Dashboard web que se actualiza solo desde la hoja de turnos.'],['Renombrar y archivar planos','Ingeniería',2,'Baja','Regla de Power Automate al subir el archivo a SharePoint.']];
+const QA={
+ '¿Cómo va la producción este mes?':'Producción de noviembre: <b>12.480 uds</b>, un 6% por encima del objetivo. La línea 2 aporta el 41%.',
+ '¿Qué KPI está en rojo?':'Solo uno: <b>plazo de entrega</b>, 81% a tiempo frente a un objetivo del 90%. Te dejo el informe en el Reports Hub.',
+ 'Compara consumo energético con 2025':'El consumo baja un <b>8,2%</b> respecto al mismo mes de 2025, sobre todo por el turno de noche.'
+};
+
+/* ---------- correos automáticos ---------- */
+const MC={
+ an:[
+  ['an-rec','Cada trimestre, 15 días antes del cierre','Entidades responsables','Recordatorio: datos del trimestre T4 · Alianza 2030','Hola. Quedan 15 días para cargar los datos del trimestre. Tienes 4 indicadores sin actualizar en el OE2. Entra en la plataforma, en Indicadores.'],
+  ['an-val','Al validar los datos de un objetivo','Personas con perfil de edición','Datos validados: {oe}','Los datos de {oe} se han validado. La edición queda cerrada para este trimestre. Si ves un error, pide la reapertura al equipo de validación.'],
+  ['an-rep','Al generar un informe','Coordinación del plan','Informe disponible: {rep}','Ya está disponible «{rep}» en Excel y PDF, con 6 objetivos, 22 indicadores y 467 tareas. Lo tienes en la plataforma, en Informes.']
+ ],
+ fx:[
+  ['fx-new','Al crear una actividad','Administración y responsable de la actividad','Nueva actividad: Recogida de alimentos (sábado)','Se ha creado la actividad «Recogida de alimentos», sábado de 9:00 a 14:00, con 20 plazas. El PIN para registrar horas es 7754.'],
+  ['fx-ins','Al inscribirse','La persona inscrita','Inscripción confirmada: {act}','Hola. Tu plaza en «{act}» está confirmada. Tus datos ya están guardados: la próxima vez no tendrás que escribirlos.'],
+  ['fx-afo','Cuando el aforo pasa del 80 %','Responsable de la actividad','Aforo al {pct} % en {act}','«{act}» tiene {ins} de {af} plazas ocupadas. Si se llena, las nuevas inscripciones irán a lista de espera.'],
+  ['fx-esp','Al quedar en lista de espera','La persona inscrita','Estás en lista de espera: {act}','La actividad está completa. Si alguien se da de baja te avisaremos por este correo.'],
+  ['fx-cod','Al entrar en «Mi área»','La persona voluntaria','Tu código para entrar: 604218','Tu código de acceso a Mi área es 604218. Caduca en 15 minutos. Tu sesión durará 30 días.'],
+  ['fx-sem','Cada lunes','Administración','Resumen semanal de actividades','La semana pasada hubo 29 actividades y 326 horas de voluntariado. 2 actividades superaron el 80 % de aforo.']
+ ],
+ pm:[
+  ['pm-acu','Al pedir una factura','Cliente','Hemos recibido tu solicitud de factura','Hola. Hemos recibido tu solicitud {fol} (ticket {tk}). Te avisaremos cuando esté emitida.{wa}'],
+  ['pm-sol','Al pedir una factura','Contadora y restaurante','{waicon}Nueva solicitud de factura {fol} · {rfc}','Nueva solicitud de factura. ID {fol}, RFC {rfc}, uso CFDI G03, ticket {tk}. Responde a este correo con el PDF y el XML.'],
+  ['pm-lee','Cuando la contadora responde con la factura','Restaurante','Facturas recibidas de la contadora: 2 archivos','He leído 1 correo de la contadora y he subido sus facturas a la app. Resultado: {fol} enviada. Lo que no se pudo asignar queda en la carpeta de revisión.'],
+  ['pm-ent','Al asignar el PDF y el XML','Cliente','¡Ya está tu factura! · ticket {tk}','Tu factura ya está en la app. También va adjunta en este correo (PDF y XML). La tienes siempre en «Mis facturas».'],
+  ['pm-cod','Al entrar en «Mis facturas»','Cliente','Tu código para ver tus facturas','Tu código para entrar a Mis facturas es 482913. Caduca en 15 minutos.'],
+  ['pm-csf','Cada 6 meses','Cada cliente','Actualiza tu Constancia de Situación Fiscal','Para que tus facturas salgan siempre bien, actualiza tu constancia. Entra en Mis facturas y súbela en un minuto.'],
+  ['pm-dfa','Cuando un cliente cambia sus datos','Restaurante','Datos fiscales actualizados desde la app','El cliente XAXX010101000 ha actualizado: CP fiscal, régimen fiscal y constancia. Revísalo en Clientes.'],
+  ['pm-res','Al hacer una reserva','Restaurante','Reserva nueva: {nom} · {cuando}','{nom} · {pers} personas · {cuando} · {oc}. Confírmala en Administración, Reservas.'],
+  ['pm-hor','Cada día, al cierre','Encargado de caja','Hora del cierre de caja','Ya casi cerramos. Saca el cierre del terminal, abre la app, Caja, Cierre. Escribe débito y crédito y pulsa Guardar cierre.'],
+  ['pm-cor','Al guardar el cierre','Restaurante','Cierre del día: tarjeta $13.057,50, llegan $12.802,37','Débito $8.077,50 · Crédito $4.980,00 · Comisión + IVA $255,13 · Llega a la cuenta $12.802,37.'],
+  ['pm-pag','Cuando el personal pide un pago','Responsable','Nuevo pago a proveedor pedido por {quien}: {prov}','{prov} · ${imp} · antes del 20/12. Ábrelo en Administración, Proveedores.'],
+  ['pm-pen','Cada mañana','Responsable','Caja: 1 pago y 2 pedidos pendientes','Pagos pendientes: P-0031 Pollería San Juan $3.150,00. Compras de la semana: bolsas para basura, limones.'],
+  ['pm-cua','Cada noche','Restaurante','Facturas de proveedores de hoy: ¿cuadran con los pagos?','Gas Regional FA-1021 $2.290,00: correcta, va a la contadora, pago P-0030. Pescados del Golfo PG-889: sin pago registrado.'],
+  ['pm-con','Cada noche','Contadora','Facturas de proveedores de hoy, con PDF y XML','Te adjunto las facturas de proveedores de hoy que cuadran con un pago: Gas Regional FA-1021, Abarrotes La Esquina B-5530.'],
+  ['pm-ban','Al conciliar con el banco','Restaurante','Caja cuadrada con el banco (16/12)','Pago P-0030: ok. Pago P-0029: ok. Cierre del 15/12: ok. Depósito de $190 sin identificar: revísalo.']
+ ],
+ hub:[
+  ['hub-sol','Al pedir vacaciones','Responsable directo','Solicitud de {m}: {q} · {f}','{q} pide {m} del {f}. Apruébala o recházala desde el Hub de RRHH con un clic.'],
+  ['hub-ok','Al aprobar','La persona y RRHH','Vacaciones aprobadas · {f}','Tu solicitud del {f} está aprobada. Ya aparece en el calendario del equipo.'],
+  ['hub-no','Al rechazar','La persona','Solicitud no aprobada · {f}','Tu solicitud del {f} no se ha aprobado. Habla con tu responsable para buscar otras fechas.'],
+  ['hub-cad','30 días antes de que caduque un curso','La persona y RRHH','Formación: {c} {d}','{q}: el curso «{c}» {d}. RRHH te propondrá una fecha para renovarlo.'],
+  ['hub-rt','Al registrar una retirada de residuos','Medio ambiente','Retirada registrada: {k} kg de {r}','Retirada de {k} kg de {r} con {g}. El documento de control queda archivado en SharePoint y suma al registro anual.'],
+  ['hub-lg','60 días antes de un vencimiento legal','Responsable del requisito','Vence {r} el {f}','{q}: «{r}» vence el {f}. Inicia la renovación y súbela al Hub de Medio Ambiente.'],
+  ['hub-mes','Día 1 de cada mes','Dirección','Resumen ambiental del mes','Consumos, residuos y CO₂ del mes anterior, con la comparación frente al año pasado. Ver el Hub de Medio Ambiente.']
+ ],
+ ck:[
+  ['pa-res','Al terminar el flujo documental','Responsable del proceso','Resumen listo: partes de inspección de noviembre','42 puntos revisados, 39 conformes, 3 incidencias leves en la planta 2. El PDF completo está en SharePoint.']
+ ],
+ bi:[
+  ['bi-alt','Cuando un KPI sale de objetivo','Responsable del área','Alerta: OEE de la línea 3 por debajo del 70 %','El OEE de la L3 ha bajado al 66 % esta semana (objetivo 75 %). Causa principal: paradas por preparación. Ver el dashboard de OEE.'],
+  ['bi-act','Cada mañana, al actualizar los datos','Equipo de BI','Actualización de datos correcta','Los 12 conjuntos de datos se han actualizado desde SAP a las 6:00. Sin errores.']
+ ],
+ hn:[
+  ['hn-inc','Al reportar una incidencia','Mantenimiento y técnico EHS','Incidencia {id} · {eq} · {pr}','{eq}: {ty}. «{ds}». Prioridad {pr}. Ábrela en la app para asignarla.'],
+  ['hn-rec','Cuando mantenimiento la recibe','Quien la reportó','Tu incidencia {id} está en reparación','Mantenimiento ha recibido la incidencia {id} ({eq}) y ya está trabajando en ella.'],
+  ['hn-cer','Al cerrar la reparación','Quien la reportó y EHS','Incidencia {id} cerrada · {eq} operativo','La reparación de {eq} está terminada y comprobada. El equipo vuelve a estar disponible.'],
+  ['hn-blq','Si la revisión de seguridad tiene un fallo','Mantenimiento, EHS y jefe de turno','Equipo bloqueado: Carretilla 03 no supera la revisión','La revisión antes de usar ha detectado {n} fallo(s): {fx}. El equipo queda fuera de servicio hasta que mantenimiento lo revise.'],
+  ['hn-sem','Cada lunes','Responsable EHS','Resumen semanal de seguridad','3 incidencias abiertas, 5 cerradas, 42 revisiones hechas. Ningún equipo bloqueado más de 24 horas.']
+ ],
+ pa:[
+  ['bi-sub','Día 1 de cada mes','Dirección y responsables de área','{rep} · {mes} (PDF)','Adjuntamos «{rep}» de {mes} en PDF, generado desde Power BI Report Builder. No hace falta licencia para abrirlo.'],
+  ['pa-fac','Al ejecutar el flujo de facturación','Cada proveedor','Factura {num} · {prov}','Adjuntamos la factura {num} en PDF. PIN de control: {pin}. Consérvelo para cualquier consulta.'],
+  ['pa-mes','Al final de cada mes','Administración','Reporte mensual de facturas emitidas','Este mes se han emitido 4 facturas por 12.566,55 €. Todas enviadas y con su PIN registrado.'],
+  ['pa-inf','Al publicar un informe paginado','Cada persona con acceso','Tu informe ya está en Teams','El informe «Cierre mensual de planta» de diciembre está disponible en la app de informes de Teams.']
+ ]
+};
+const EX={oe:'OE2',rep:'Informe trimestral T4',act:'Taller de cocina comunitaria',pct:'83',ins:'10',af:'12',fol:'S-00640',tk:'1-50312',rfc:'XAXX010101000',wa:'',waicon:'',nom:'Familia Ramírez',cuando:'Sáb 19/12, 14:30',pers:'6',oc:'Comida familiar',quien:'Laura (cocina)',prov:'Pollería San Juan',imp:'3.150,00',num:'FAC-2026-0118',pin:'7Q4K'};
+const fill=(t,x)=>t.replace(/\{(\w+)\}/g,(m,k)=>x&&k in x?esc(x[k]):'');
+const hhmm=()=>{const d=new Date();return String(d.getHours()).padStart(2,'0')+':'+String(d.getMinutes()).padStart(2,'0')};
+function send(key,id,x){const m=MC[key].find(r=>r[0]===id);if(!m)return;const a=apps.find(z=>z.key===key);S.mail.unshift({k:key,c:a.color,app:a.name,to:m[2],s:fill(m[3],x),b:fill(m[4],x),t:hhmm()});S.mo=0;S.mnew=(S.mnew||0)+1;if(S.booted)toast(a.name,fill(m[3],x),m[2])}
+
+/* ---------- English ---------- */
+let L='es';const T=(es,en)=>L==='en'?en:es;
+const EN={
+ pm:{name:'Restaurant app',who:'Management app for a restaurant in Mexico · 2025–2026',what:'It started as a form to request invoices. Today it runs all the admin: customer invoices with the accountant in the loop, a «My invoices» portal, bookings, the daily cash close, supplier payments and invoices, weekly purchases and bank reconciliation. It emails an alert for everything pending.',bl:'Invoices, bookings, cash, suppliers and bank'},
+ an:{name:'Alianza Navarra 2030',who:'Platform for an environmental consultancy · 2026',what:'Replaces the shared Excel of a strategic plan: objectives, indicators, actions and evaluation in a web app with access profiles.',bl:'Plan and evaluate a strategic plan'},
+ fx:{name:'Volunteering and activities',who:'App suite for a non-profit · 2026',what:'Four connected apps that replace a shared sheet that kept breaking: hour logging, sign-ups, attendance and a dashboard.',bl:'Hours, sign-ups and attendance'},
+ ck:{name:'AI agents',who:'Projects at Grupo Cosmos XXI · 2026',what:'Agents that work for the team: one interviews each person and finds tasks that can be automated, another answers questions about KPIs, and reports are published as web dashboards.',bl:'Agents that interview and answer'},
+ bi:{name:'Data analysis and dashboards',who:'Grupo Cosmos XXI · 2026',what:'Statistical analysis of quality self-checks on OLAP cubes, with Python and R inside Power BI: control charts, process capability (Cp, Cpk), normality and outliers. Plus the plant dashboards as custom web apps (Node.js or Flask, SQL Server and Chart.js) on the SAP OLAP cubes: OEE from PLC data in 11 tabs, scrap and PPM, IATF maintenance, sales vs budget, quality walls and a purchasing platform with approvals and signing integrated with SAP.',bl:'SPC statistics and 10 SAP dashboards'},
+ pa:{name:'Reporting and automation',who:'Granja Los Alecos · Power BI Data Analyst · 2024–2026',what:'Management dashboards and paginated reports (.rdl) that build and send themselves: supplier invoices from a single template with a control PIN, and PDF reports inside Teams with no Premium licences. Result: 40% less reporting time.',bl:'Automatic reports with no Premium licences'},
+ hn:{name:'Paperless EHS',who:'EHS Risk Analyst internship at Hydro-Navarra · 2023–2024',what:'A project to digitise the plant and remove paper. Anyone reports an equipment fault (forklifts, cranes) from their phone, maintenance gets it by email straight away, and safety checks are no longer on paper.',bl:'Incidents and checks without paper'},
+ hub:{name:'HR and Environment Hub',who:'Projects at Grupo Cosmos XXI · 2026',what:'Two internal portals that bring together what was spread across Excel, emails and folders: people (org chart, holidays, training) and environment (waste, consumption and CO₂, legal requirements). For environment the goal is to stop building the non-financial report (EINF) from about 13 separate Excel files: one data source that feeds both the KPIs and each plant’s GRI indicators.',bl:'People and environment in one portal'},
+ tfm:{name:'Master’s thesis: alfalfa microbiome',who:'Master’s thesis · MSc Environmental Agrobiology, UPNA · June 2024',what:'“Effects of semiarid conditions on rhizosphere and soil microbiome composition in alfalfa plants”. I sampled alfalfa in three plots in the Bardenas Reales (one irrigated, two rainfed), sequenced the 16S rRNA gene and analysed soil and rhizosphere bacterial communities: QIIME 2 on Linux and statistics in R. Bacteria that help the plant cope with drought (PGPR), such as Actinobacteria, increase where there is less water.',bl:'Drought and the alfalfa microbiome: QIIME 2 and R'}
+};
+const VEN={ia:'AI ticket reading and replies',pafl:'All my Power Automate flows',indic:'Indicators with numerator and denominator',mig:'Excel matrix migration',usr:'Profiles, permissions and performance',mi:'«My area» with an email code',gh:'Publishing with GitHub Actions',crm:'Migration and reconciliation with the CRM',est:'Statistics: PERMANOVA, ANOSIM and ANCOM',iso:'Environment: ISO 14001 by plant',fact:'Invoice request with the accountant',mis:'«My invoices» with an email code',res:'Bookings',caja:'Cash close with card fees',prov:'Supplier payments, invoices and purchases',banco:'Bank reconciliation',flujos:'Automatic emails',login:'Login with email and PIN',panel:'Dashboard',obj:'Objectives with detail cards',inf:'Automatic reports',horas:'Hour logging with PIN',ins:'Sign-up with capacity and waiting list',lista:'Attendance with automatic totals',radar:'Radar agent: interview',backlog:'Radar agent: admin backlog',chat:'Conversational KPI agent',docs:'Document flow with Python and AI',hub:'Web dashboards outside Power BI',otros:'Other agents and tools',spc:'Self-checks: SPC with Python and R',cat:'Dashboard catalogue',dash:'Open a dashboard with filters',lic:'How we did it with no Premium licences',gdash:'Dashboards: production, purchasing and testing',doe:'Design of experiments',rdl:'Paginated reports (.rdl)',teams:'Reports in Teams with no Premium licences',inc:'Incident report to maintenance',rev:'Safety check before using equipment',org:'HR: org chart',vac:'HR: holidays with approval',for:'HR: training and expiry dates',co2:'Environment: consumption and CO₂',leg:'Environment: legal requirements',qiime:'QIIME 2 pipeline on Linux',mic:'Microbiome: soil vs rhizosphere',dis:'Sampling and experimental design',pgpr:'PGPR evaluation'};
+const VEN2={pa:{fact:'Automatic supplier invoices',panel:'Dashboard'},hn:{panel:'Incident panel and HSE report',dash:'EHS dashboard in Power BI'},hub:{res:'Environment: waste log'},an:{panel:'Plan progress dashboard',act:'Actions and tasks'},fx:{panel:'Activities dashboard',act:'Create and close activities'}};
+const vlab=(a,x)=>L==='en'?((VEN2[a.key]||{})[x[0]]||VEN[x[0]]||x[1]):x[1];
+const TAGEN={cos:'Grupo Cosmos XXI',gra:'Granja Los Alecos',hyd:'Hydro-Navarra',ind:'Freelance project',zubi:'For ZUBI',mas:'Master’s, UPNA'};
+const FEAT=['an','bi','pa'];
+const FWHY={an:['El proyecto más grande: 36 tablas y 44 pantallas, de Excel a web','The biggest project: 36 tables and 44 screens, from Excel to web'],bi:['Estadística de verdad: Cp, Cpk y gráficos de control con Python y R','Real statistics: Cp, Cpk and control charts with Python and R'],pa:['Informes automáticos para toda la plantilla sin pagar licencias','Automatic reports for the whole company with no licence cost']};
+const JEN=[
+ {w:'Jan 2026 – present',t:'IT Technician / Data & Automation Analyst',c:'Grupo Cosmos XXI',li:['Statistical quality analysis with Python and R on OLAP cubes (statistical process control)','Process automation with Power Automate and Power Apps','AI agents with Copilot Studio and the Claude API','Document reading with Python and OCR; SharePoint as document base','Internal training: using the apps, digitisation, AI agents and Microsoft Copilot 365'],proj:[['Reports Hub','Node and SQL Server web app with 5 reports on the OLAP cubes: self-checks with Cpk, changeovers, sales vs budget, scrap and PPM, and purchasing'],['KPI agent','Chat inside the KPI dashboard using Claude tool use on the real data'],['3DExperience agent','From the projects PDF and tasks CSV to an Excel delay report, with AI'],['Radar agent','Interviews the team and finds tasks to automate'],['Document flow','SharePoint, Python, Excel, PDF and AI summary'],['HR and Environment Hub','People portal and, for environment, a single data source for KPIs and the non-financial report (EINF)'],['SPC self-checks','Python and R statistics on OLAP cubes: Cp, Cpk and control charts'],['Plant dashboards','Own web apps on the SAP OLAP cubes: OEE from PLC data, scrap and PPM, IATF maintenance, sales vs budget'],['Purchasing platform','Orders and approvals against SAP, two-factor signing and budget control'],['PDF checker','Fixes only the green/red headers of measurement reports against their tolerance, in Python']]},
+ {w:'2025 – present',t:'Freelance app developer',c:'Client projects',li:['Custom web apps with Google Workspace, automatic emails and turnkey delivery'],proj:[['Alianza Navarra 2030','Planning and evaluation platform for an environmental consultancy (via ZUBI)'],['Volunteering and activities','Suite of 4 apps for a non-profit in Pamplona'],['Restaurant app','Invoices, bookings, cash, suppliers and bank for a restaurant in Mexico']]},
+ {w:'May 2024 – Jan 2026',t:'Power BI Data Analyst',c:'Granja Los Alecos SLU',li:['Power BI dashboards for production, purchasing, testing and design of experiments (ANOVA)','Paginated reports (.rdl) with Power BI Report Builder and automated supplier invoicing with Power Automate','PDF reports inside Teams with Power Apps, with no Premium licences','<span class="hl">+25%</span> operational efficiency','<span class="hl">−40%</span> time spent on reporting'],proj:[['★ No Premium licences','Report Builder, Power Automate and Power Apps in Teams, at no extra cost'],['Production, purchasing and testing dashboards','Production, purchasing spend, lab and field tests'],['Design of experiments','2×2 factorial with ANOVA to decide with data'],['Paginated reports (.rdl)','Fixed layout, built and sent automatically'],['Supplier invoices','One template, control PIN and automatic sending'],['Reports in Teams','PDFs in Power Apps with no Premium licences']]},
+ {w:'Sep 2023 – Apr 2024',t:'EHS Risk Analyst (internship)',c:'Hydro-Navarra',li:['Plant digitisation project to remove paper','Training staff on the apps and the digital switch','App to report equipment incidents (forklifts, cranes) to maintenance, with automatic email alerts','Digital safety checks that lock the equipment if something fails','<span class="hl">−35%</span> time on HSE reporting'],proj:[['Incidents to maintenance','Forklifts and cranes, with an email alert'],['Safety checks','Digital checklist that locks the equipment'],['EHS dashboard','HSE reporting in Power BI']]},
+ {w:'Jan 2021 – Jun 2021',t:'English Coach (volunteer)',c:'EDUCAFIN Guanajuato (Mexico)',li:['Online English classes for young people','Conversation clubs and grammar support'],proj:[]},
+ {w:'Sep 2019 – Jul 2020',t:'English teacher · external advisor',c:'PRONI Guanajuato (Mexico)',li:['English classes in primary school, years 1 to 6','Conversation clubs'],proj:[]},
+ {w:'Jan 2018 – Jun 2019',t:'Environmental consultant and data analyst',c:'BIMAS, S.A. de C.V. (Mexico)',li:['Data analysis and Environmental Impact Statements','Field supervision and staff management','Training on safety, waste and environmental law']},
+ {w:'Aug 2017 – Dec 2017',t:'EHS Assistant',c:'Eaton Hydraulics (Mexico)',li:['Waste management','Training on waste, incidents and PPE','Compliance with health, safety and environmental rules']},
+];
+const PH={'Experiencia':'Experience','Formación':'Education','Analista de datos y BI · Automatización · Pamplona':'Data & BI Analyst · Automation · Pamplona, Spain',
+'Ingeniera ambiental con máster, especializada en análisis de datos. Convierto datos de producción, calidad y seguridad en decisiones: estadística, modelos de datos y dashboards en Power BI. Y automatizo lo que se repite.':'Environmental engineer with a master’s degree, specialised in data analysis. I turn production, quality and safety data into decisions: statistics, data models and Power BI dashboards. And I automate what repeats.',
+'Análisis':'Analysis','Power Automate · Power Apps · Apps Script · Google Drive, Sheets y Gmail · SharePoint':'Power Automate · Power Apps · Apps Script · Google Drive, Sheets and Gmail · SharePoint','Programación':'Programming','R (microeco, vegan) · Python · Linux y Bash · QIIME 2 · Node.js · Git':'R (microeco, vegan) · Python · Linux and Bash · QIIME 2 · Node.js · Git','Automatización':'Automation','IA':'AI','Python (pandas) · R · estadística y SPC · SQL · OLAP':'Python (pandas) · R · statistics and SPC · SQL · OLAP','Copilot Studio · API de Claude · OCR':'Copilot Studio · Claude API · OCR',
+'Ver mis proyectos ↓':'See my projects ↓','de tiempo en hacer informes':'time spent on reports','de eficiencia operativa':'operational efficiency','de tiempo en el reporte de seguridad':'time on safety reporting',
+'Mis proyectos':'My projects','Proyectos':'Projects','Apps, dashboards, análisis y automatizaciones. Puedes abrirlos aquí mismo, con datos inventados.':'Apps, dashboards, analyses and automations. Open them right here, with made-up data.','Elige un proyecto':'Pick a project','Pulsa sus funciones':'Click its features','Recibe al momento los correos que envía solo':'See the emails the app sends on its own',
+'Correos':'Emails','Bandeja de correo':'Inbox','Lo que las apps envían solas mientras las usas':'What the apps send on their own while you use them','Demos recreadas con datos ficticios: no contienen datos de clientes, voluntarios ni empresas.':'Demos rebuilt with fictitious data: no client, volunteer or company data. The demo screens are in Spanish.',
+'Cómo trabajo':'How I work','Del dato en bruto a una herramienta que el equipo usa cada día, en siete pasos.':'From raw data to a tool the team uses every day, in seven steps.',
+'La pregunta':'The question','Qué decisión hay que tomar y con qué dato.':'Which decision to make, and with which data.','Entrevistas · proceso':'Interviews · process','Los datos':'The data','Los extraigo, los limpio y los modelo.':'I extract, clean and model them.',
+'El análisis':'The analysis','Estadística para separar señal de ruido.':'Statistics to separate signal from noise.','Los dashboards':'The dashboards','Dashboards e informes que se leen en segundos.':'Dashboards and reports you can read in seconds.',
+'La herramienta':'The tool','Una app a medida para que el equipo trabaje sin Excel.':'A custom app so the team can work without Excel.','Los avisos':'The alerts','Todo se actualiza y avisa solo, por correo.':'Everything updates and sends alerts by email on its own.','Power Automate · correos · IA':'Power Automate · emails · AI',
+'La formación':'The training','Enseño a usarla y la entrego con su guía.':'I teach people to use it and hand it over with a guide.','Sesiones · guías · soporte':'Sessions · guides · support',
+'Formación e idiomas':'Education and languages','Máster en Agrobiología Ambiental':'MSc Environmental Agrobiology','Universidad Pública de Navarra (UPNA) y Universidad del País Vasco (UPV/EHU) · 2022–2024 · título oficial':'Public University of Navarre (UPNA) and University of the Basque Country (UPV/EHU) · 2022–2024 · official degree',
+'Trabajo de fin de máster: efecto de la sequía en el microbioma del suelo y de la rizosfera de la alfalfa en las Bardenas Reales, con QIIME 2 en Linux y estadística en R.':'Master’s thesis: effect of drought on the soil and rhizosphere microbiome of alfalfa in the Bardenas Reales, with QIIME 2 on Linux and statistics in R.','Probar el análisis →':'Try the analysis →',
+'Maestría en Ciencias Ambientales':'MSc Environmental Sciences','Universidad Autónoma de San Luis Potosí (México) · 2020–2022':'Autonomous University of San Luis Potosí (Mexico) · 2020–2022','University of Belize · 2018–2019 · programa intensivo de inmersión en inglés':'University of Belize · 2018–2019 · intensive English immersion programme',
+'Grado en Ingeniería Ambiental':'BEng Environmental Engineering','Universidad Tecnológica de Querétaro, UTEQ (México) · 2013–2017':'Technological University of Querétaro, UTEQ (Mexico) · 2013–2017','Cursos y certificaciones':'Courses and certifications',
+'Adopción de Microsoft Intune':'Microsoft Intune adoption','4Elitech, formación de Grupo Cosmos XXI · diciembre de 2026 ·':'4Elitech, Grupo Cosmos XXI training · December 2026 ·','En curso':'In progress','IA generativa con Microsoft Copilot para impulsar la productividad':'Generative AI with Microsoft Copilot to boost productivity','ESIC, formación de Grupo Cosmos XXI · diciembre de 2026 ·':'ESIC, Grupo Cosmos XXI training · December 2026 ·',
+'Santander Open Academy · 2024 · 8 horas':'Santander Open Academy · 2024 · 8 hours','Introducción a la ciencia de datos':'Introduction to data science','Santander Open Academy, contenido de IE University · 2024 · 6 horas':'Santander Open Academy, content by IE University · 2024 · 6 hours',
+'Habilidades y competencias clave para el mundo profesional':'Key skills and competences for the professional world','Introducción a las habilidades digitales':'Introduction to digital skills','Teaching Knowledge Test (TKT), módulos 1 a 3':'Teaching Knowledge Test (TKT), modules 1 to 3','APTIS, nivel global B2 (cuatro destrezas)':'APTIS, overall B2 (four skills)',
+'Idiomas':'Languages','Español':'Spanish','Nativo':'Native','Inglés':'English','Inglés acreditado con APTIS B2 y Teaching Knowledge Test (Cambridge).':'English certified with APTIS B2 and the Cambridge Teaching Knowledge Test.','Demos con datos ficticios · 2026':'Demos with fictitious data · 2026',
+'Descargar CV (PDF)':'Download CV (PDF)','Contacto':'Contact','Escríbeme por LinkedIn':'Message me on LinkedIn','Apps destacadas':'Featured apps','Más proyectos':'More projects','¿Hablamos?':'Shall we talk?','Busco proyectos de análisis de datos, BI y automatización.':'I’m looking for data analysis, BI and automation projects.'};
+const RPH=Object.fromEntries(Object.entries(PH).map(([a,b])=>[b,a]));
+function i18nStatic(){const map=L==='en'?PH:RPH;const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement.closest('script,#tabs,#side,#apph,#body,#mlist,#mread,#tl,#toast,#mtitle')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});let n;while(n=w.nextNode()){const k=n.nodeValue.trim();if(map[k])n.nodeValue=n.nodeValue.replace(k,map[k])}
+ document.documentElement.lang=L;document.querySelectorAll('[data-cv]').forEach(a=>{a.href=L==='en'?'cv-brenda-calzada-en.pdf':'cv-brenda-calzada.pdf'});document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===L))}
+/* ---------- render ---------- */
+const CO=[['cos','Grupo Cosmos XXI · 2026–hoy'],['gra','Granja Los Alecos · 2024–2026'],['hyd','Hydro-Navarra · 2023–2024'],['ind','Proyectos independientes y ZUBI']];
+const ORD=['pm','an','fx','ck','bi','pa','hn','hub','tfm'];
+const TV={'Biomasa seca':{m:1.8,u:'g'},'Longitud de raíz':{m:14,u:'cm'},'Clorofila':{m:32,u:'SPAD'}};
+const BL={pm:'Facturas, reservas, caja, proveedores y banco',an:'Planificar y evaluar un plan estratégico',fx:'Horas, inscripciones y pase de lista',ck:'Agentes que entrevistan y responden',bi:'Estadística SPC y 17 dashboards con datos de SAP',tfm:'Sequía y microbioma de la alfalfa: QIIME 2 y R',pa:'Informes automáticos sin licencias Premium',hn:'Incidencias y revisiones sin papel',hub:'Personas y medio ambiente en un portal'};
+const TAG={cos:'Grupo Cosmos XXI',gra:'Granja Los Alecos',hyd:'Hydro-Navarra',ind:'Proyecto independiente',zubi:'Para ZUBI',mas:'Máster UPNA'};
+const cur=()=>apps[S.app];
+const view=()=>S.v[cur().key]||cur().views[0][0];
+function flows(a){
+ const l=MC[a.key];
+ return `<h3>Lo que la app envía sola por correo</h3><p class="note" style="margin:4px 0 12px">Cada fila es un correo automático: cuándo sale, a quién y qué dice. Pulsa «Ver» y aparece abajo, en la bandeja.</p>
+ ${l.map(m=>`<div class="row"><span><span class="pill" style="margin-bottom:4px">${esc(m[1])}</span><br><b>${esc(fill(m[3],EX).replace(/^\s*/,''))}</b><br><span class="note">Para: ${esc(m[2])}</span></span><button data-a="mail-ex" data-i="${m[0]}">Ver</button></div>`).join('')}`;
+}
+let tt;function toast(app,subj,to){const t=$('#toast');t.innerHTML=`<small>Correo automático enviado · ${esc(app)}</small><b>${subj}</b><small>Para: ${esc(to)}</small><u>Ver en la bandeja ↓</u>`;t.hidden=false;clearTimeout(tt);tt=setTimeout(()=>{t.hidden=true},6000)}
+function drawMail(){
+ const a=cur(),M=S.mail.filter(m=>m.k===a.key),o=M[S.mo];
+ $('#mcount').textContent=M.length;
+ $('#mtitle').textContent=T('Bandeja de correo · ','Inbox · ')+T(a.name,EN[a.key].name);
+ $('#mbadge').textContent=M.length;
+ $('#mlist').innerHTML=M.length?M.map((m,i)=>`<button class="mi" aria-current="${i===S.mo}" data-a="mail-open" data-i="${i}"><span class="dot" style="background:${m.c}"></span><span><b>${m.s}</b><span class="note">${esc(m.app)} → ${esc(m.to)} · ${m.t}</span></span></button>`).join(''):`<div style="padding:16px"><p class="note">${MC[a.key]?'Esta app aún no ha enviado correos. Usa sus funciones o mira la lista completa.':'Esta app no envía correos: sus resultados se ven en la ventana de arriba.'}</p>${MC[a.key]&&a.views.some(x=>x[0]==='flujos')?'<button style="margin-top:10px" data-a="view" data-i="flujos">Ver sus correos automáticos</button>':''}</div>`;
+ $('#mread').innerHTML=o?`<div class="mh" style="background:${o.c}">${esc(o.app)}</div><div style="padding:16px"><p class="note">De: ${esc(o.app)} &lt;avisos@app-ejemplo&gt;<br>Para: ${esc(o.to)} · ${o.t}</p><h3 style="margin:10px 0">${o.s}</h3><p>${o.b}</p><p class="note" style="margin-top:14px">Correo automático enviado por la app. No hace falta responder.</p></div>`:'';
+}
+function draw(){
+ const a=cur(),v=view();
+ document.documentElement.style.setProperty('--a',a.color);
+ const card=(k,f)=>{const i=apps.findIndex(x=>x.key===k),x=apps[i],h=rng(k),E=EN[k];return `<button class="card" role="tab" style="--c:${x.color}" aria-selected="${i===S.app}" data-a="tab" data-i="${i}">${f?`<span class="star">★ ${T('Destacada','Featured')}</span>`:''}<span class="pv"><b></b>${[0,1,2].map(()=>`<i style="height:${20+Math.round(h()*(f?50:30))}px"></i>`).join('')}</span><span class="cb"><strong>${esc(T(x.name,E.name))}</strong><span>${esc(T(BL[k],E.bl))}</span>${f?`<span class="why">${esc(T(...FWHY[k]))}</span>`:''}<em>${esc((L==='en'?TAGEN:TAG)[x.co==='ind'&&k==='an'?'zubi':x.co])}</em></span></button>`};
+ $('#tabs').innerHTML=`<div class="tabs" role="tablist">${ORD.map(k=>card(k,0)).join('')}</div>`;
+ const E=EN[a.key];$('#side').innerHTML=`<h3>${esc(T(a.name,E.name))}</h3><p class="who">${esc(T(a.who,E.who))}</p><p>${esc(T(a.what,E.what))}</p><b>${T('Funciones, pulsa para verlas','Features: click to see them')}</b><div class="fx">${a.views.map(x=>`<button aria-current="${x[0]===v}" data-a="view" data-i="${x[0]}">${esc(vlab(a,x))}</button>`).join('')}</div><p class="tech">${esc(a.tech)}</p>`;
+ $('#url').textContent='https://'+a.url+'/'+v;
+ $('#apph').innerHTML=`<b>${esc(T(a.name,E.name))}</b>`+a.views.map(x=>`<button aria-current="${x[0]===v}" data-a="view" data-i="${x[0]}">${esc(x[2]||x[1].split(' ')[0])}</button>`).join('');
+ $('#body').innerHTML=v==='flujos'?flows(a):a.render(v);
+ drawMail();
+ const ch=$('#chat');if(ch)ch.scrollTop=ch.scrollHeight;
+}
+const go=(v)=>{S.v[cur().key]=v;draw()};
+
+const act={
+ lang:i=>{L=i;draw();drawJobs();i18nStatic()},
+ tab:i=>{S.app=+i;S.mo=0;draw();if(innerWidth<900)$('#side').scrollIntoView({block:'start'})},
+ view:i=>{if(cur().key==='an'&&i!=='login'&&!S.an.logged){S.an.logged=true}if(i==='login')S.an.logged=false;go(i)},
+ 'an-af':i=>{S.an.af=i;draw()},
+ 'an-mig':()=>{S.an.mig=1;draw()},
+ 'pm-ia':()=>{S.pm.ia=1;draw()},
+ 'pm-rsp':()=>{S.pm.rsp=+$('#pmrsp').value;draw()},
+ 'pa-fco':i=>{S.pa.fco=i;draw()},
+ 'fx-mi':()=>{S.fx.mi=1;send('fx','fx-cod');draw()},
+ 'fx-cert':()=>{S.fx.cert=1;draw()},
+ 'fx-close':()=>{S.fx.ac=1;draw()},
+ 'fx-gh':()=>{S.fx.gh=0;const t=setInterval(()=>{S.fx.gh++;if(S.fx.gh>=4)clearInterval(t);draw()},600)},
+ 'fx-crm':()=>{S.fx.crm=1;draw()},
+ 'an-login':()=>{S.an.perfil=$('#anr').value;S.an.logged=true;go('panel')},
+ 'an-eje':i=>{S.an.eje=+i;draw()},
+ 'an-oe':i=>{S.an.oe=i;draw()},
+ 'an-back':()=>{S.an.oe=null;draw()},
+ 'an-val':()=>{send('an','an-val',{oe:S.an.oe});draw();$('#anmsg').innerHTML='<div class="msg">✓ Datos validados. La edición queda cerrada para este trimestre. Correo enviado a las personas con perfil de edición.</div>'},
+ 'an-rep':i=>{S.an.rep=['Informe trimestral T4','Memoria anual 2026','Seguimiento por entidad'][i];send('an','an-rep',{rep:S.an.rep});draw()},
+ 'fx-hrs':()=>{const a=acts[$('#fact').value],p=$('#fpin').value.trim();
+  if(p===a.pin){if(a.d.startsWith('Hoy')){S.fx.hrs+=a.h;S.fx.msg=`<div class="msg">✓ ${a.h} horas registradas en «${esc(a.n)}». ¡Gracias!</div>`}else S.fx.msg='<div class="msg warn">Esta actividad no es hoy: el registro se abre el día y a la hora de la actividad.</div>'}
+  else S.fx.msg='<div class="msg bad">PIN incorrecto. Pídelo a la persona responsable de la actividad.</div>';draw()},
+ 'fx-ins':i=>{const a=acts[i];if(a.ins>=a.af){send('fx','fx-esp',{act:a.n});S.fx.insMsg=`<div class="msg warn">Estás en lista de espera de «${esc(a.n)}». Te avisamos por correo si queda una plaza.</div>`}
+  else{a.ins++;const p=a.ins/a.af;S.fx.insMsg=`<div class="msg">✓ Inscripción en «${esc(a.n)}» guardada.${p>=.8?' Aviso enviado a la responsable: aforo al '+Math.round(p*100)+'%.':''}</div>`}draw()},
+ 'fx-chk':i=>{S.fx.lista[i]=!S.fx.lista[i];draw()},
+ 'fx-per':i=>{S.fx.per=i;draw()},
+ 'pm-fac':()=>{S.pm.wa=$('#pwa').checked;S.pm.folio=622+Math.floor(Math.random()*30);S.pm.step=0;S.pm.tk=$('#ptk').value;S.pm.rfc=$('#prfc').value;const x=pmx();send('pm','pm-acu',x);send('pm','pm-sol',x);S.pm.step=1;draw()},
+ 'mail-ex':id=>{send(cur().key,id,EX);drawMail();$('#inbox').scrollIntoView({block:'nearest'})},
+ 'bi-ar':i=>{S.bi.ar=i;draw()},
+ 'bi-open':i=>{S.bi.cur=i;go('dash')},
+ 'bi-pg':i=>{S.bi.rp=Math.max(1,S.bi.rp+ +i);S.bi.rmsg='';draw()},
+ 'bi-exp':i=>{S.bi.rmsg=`<div class="msg">✓ «${esc(RDL[S.bi.rr].n)}» exportado a ${i} con el mismo formato en todas las páginas (en la demo no se descarga).</div>`;draw()},
+ 'bi-mail':()=>{send('pa','bi-sub',{rep:RDL[S.bi.rr].n,mes:S.bi.rm});S.bi.rmsg='<div class="msg">✓ Suscripción creada: el informe llegará en PDF el día 1 de cada mes. Mira la bandeja.</div>';draw()},
+ 'hub-dep':i=>{S.hub.dep=i;draw()},
+ 'hub-vac':()=>{const x=['Tú',$('#hvd').value+' – '+$('#hvh').value,$('#hvm').value,'Pendiente'];S.hub.sol.unshift(x);send('hub','hub-sol',{q:x[0],f:x[1],m:x[2]});draw()},
+ 'hub-apr':i=>{const x=S.hub.sol[i];x[3]='Aprobada';send('hub','hub-ok',{q:x[0],f:x[1]});draw()},
+ 'hub-rec':i=>{const x=S.hub.sol[i];x[3]='Rechazada';send('hub','hub-no',{q:x[0],f:x[1]});draw()},
+ 'hub-for':()=>{FOR.filter(f=>f[2]<=30).forEach(f=>send('hub','hub-cad',{q:f[0],c:f[1],d:f[2]<0?'ya ha caducado':'caduca en '+f[2]+' días'}));draw()},
+ 'hub-ret':()=>{const x=[$('#hrt').value,$('#hrg').value,num($('#hrk').value),'16/12'];S.hub.ret.unshift(x);send('hub','hub-rt',{r:x[0],k:n0(x[2]),g:x[1]});draw()},
+ 'hub-mes':i=>{S.hub.mes=i;draw()},
+ 'hub-leg':i=>{S.hub.leg[i]=1;const x=LEG[i];send('hub','hub-lg',{r:x[0],q:x[1],f:x[2]});draw()},
+ 'hn-inc':()=>{const H=S.hn,x={id:'INC-0'+(++H.n),eq:$('#heq').value,ty:$('#hty').value,pr:$('#hpr').value,ds:$('#hds').value};H.inc.unshift([x.id,x.eq,x.ty,x.pr,0]);send('hn','hn-inc',x);draw()},
+ 'hn-adv':i=>{const r=S.hn.inc[i];r[4]++;send('hn',r[4]===1?'hn-rec':'hn-cer',{id:r[0],eq:r[1]});draw()},
+ 'hn-ok':i=>{S.hn.rv[i]=true;S.hn.rmsg='';draw()},
+ 'hn-ko':i=>{S.hn.rv[i]=false;S.hn.rmsg='';draw()},
+ 'hn-rev':()=>{const H=S.hn,f=chk.filter((c,i)=>H.rv[i]===false);H.revs++;if(f.length){send('hn','hn-blq',{n:f.length,fx:f.join(', ').toLowerCase()});H.rmsg='<div class="msg bad">Equipo bloqueado. Aviso enviado a mantenimiento, EHS y jefe de turno.</div>'}else H.rmsg='<div class="msg">✓ Revisión guardada. La carretilla se puede usar.</div>';H.rv={};draw()},
+ 'goapp':i=>{const [k,v]=i.split('|');S.app=apps.findIndex(a=>a.key===k);S.mo=0;if(k==='an')S.an.logged=true;S.v[k]=v;draw();$('#apps').scrollIntoView()},
+ 'tfm-var':i=>{S.tfm.var=i;draw()},
+ 'doe-new':()=>{S.doe.seed++;draw()},
+ 'hub-iso':i=>{S.hub.iso=i;draw()},
+ 'tfm-new':()=>{S.tfm.seed++;draw()},
+ 'tfm-run':()=>{S.tfm.step=Math.min(6,S.tfm.step+1);draw()},
+ 'tfm-com':i=>{S.tfm.com=i;draw()},
+ 'tfm-rnd':()=>{S.tfm.rnd++;draw()},
+ 'tfm-all':()=>{S.tfm.step=6;draw()},
+ 'tfm-reset':()=>{S.tfm.step=0;draw()},
+ 'spc-sh':()=>{S.spc.shift=!S.spc.shift;draw()},
+ 'spc-new':()=>{S.spc.seed++;draw()},
+ 'mail-go':()=>{const b=$('#inbox');b.scrollIntoView({block:'center'});b.classList.remove('flash');void b.offsetWidth;b.classList.add('flash')},
+ 'mail-open':i=>{S.mo=+i;drawMail()},
+ 'pm-step':()=>{S.pm.step=Math.min(3,S.pm.step+1);const x=pmx();if(S.pm.step===2)send('pm','pm-lee',x);if(S.pm.step===3)send('pm','pm-ent',x);draw()},
+ 'pm-code':()=>{S.pm.mis=1;send('pm','pm-cod');draw()},
+ 'pm-in':()=>{if($('#pcod').value.trim()==='482913'){S.pm.mis=2;S.pm.misErr=false}else S.pm.misErr=true;draw()},
+ 'pm-cons':()=>{S.pm.cons=true;send('pm','pm-dfa');draw()},
+ 'pm-res':()=>{const r=[$('#rnm').value||'Sin nombre',$('#rpp').value||'2',$('#rwh').value||'Por confirmar',$('#roc').value,false];S.pm.res.push(r);send('pm','pm-res',{nom:r[0],pers:r[1],cuando:r[2],oc:r[3]});draw()},
+ 'pm-conf':i=>{S.pm.res[i][4]=true;draw()},
+ 'pm-pay':i=>{const p=S.pm.pag[i];p[4]='Pagado';p[5]=1;draw()},
+ 'pm-new':()=>{const [n,m]=$('#pnp').value.split('·');S.pm.pag.push(['P-00'+(32+S.pm.pag.length-3),(n||'Proveedor').trim(),num(m),'pedido por ti · antes del 20/12','Pendiente',0]);send('pm','pm-pag',{quien:'Laura (cocina)',prov:(n||'Proveedor').trim(),imp:eur(num(m))});draw()},
+ 'pm-comp':i=>{S.pm.comp[i][1]=!S.pm.comp[i][1];draw()},
+ 'pm-conc':()=>{S.pm.conc=true;send('pm','pm-ban');draw()},
+ 'ck-area':i=>{S.ck.area=i;draw()},
+ 'pa-gen':()=>{if(S.pa.run)return;S.pa.run=1;const t=setInterval(()=>{S.pa.inv++;const k=S.pa.inv-1;send('pa','pa-fac',{num:'FAC-2026-'+String(118+k).padStart(4,'0'),prov:pv[k][0],pin:pins[k]});if(S.pa.inv>=pv.length){clearInterval(t);S.pa.run=0;send('pa','pa-mes')}draw()},450)},
+ 'pa-reset':()=>{S.pa.inv=0;draw()},
+ 'pa-rep':i=>{S.pa.rep=i;S.pa.dl=false;draw()},
+ 'pa-dl':()=>{S.pa.dl=true;draw()},
+ 'pa-flow':()=>{S.pa.flow=0;draw();const t=setInterval(()=>{S.pa.flow++;if(S.pa.flow>=4){clearInterval(t);send('ck','pa-res');if(cur().key!=='ck')drawMail()}if(cur().key==='ck')draw()},800)},
+ 'rd-ans':i=>{const R=S.rd;R.log.push(['u',esc(RQ[R.step].o[i])]);R.step++;if(R.step<RQ.length)R.log.push(['b',RQ[R.step].q]);else R.log.push(['b','Gracias. Con esto ya tengo lo necesario para registrar la necesidad.']);draw()},
+ 'rd-reset':()=>{S.rd.step=0;S.rd.log=[['b',RQ[0].q]];draw()},
+ 'rd-area':i=>{S.rd.area=i;draw()},
+ 'ck-q':q=>{S.ck.chat.push(['u',esc(q)]);S.ck.chat.push(['b',QA[q]]);draw()}
+};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b||!act[b.dataset.a])return;if(b.type==='checkbox'){act[b.dataset.a](b.dataset.i);return}act[b.dataset.a](b.dataset.i)});
+document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.matches('.clk')){act[e.target.dataset.a](e.target.dataset.i)}});
+document.addEventListener('change',e=>{{const a=e.target.dataset.a,B=S.bi;if(a==='bi-sl'){B.f[B.cur][+e.target.dataset.i]=e.target.value;draw();return}if(a==='bi-sel'){B.cur=e.target.value;draw();return}if(a==='bi-rr'){B.rr=+e.target.value;B.rp=1;B.rmsg='';draw();return}if(a==='bi-rm'){B.rm=e.target.value;draw();return}if(a==='spc-c'){S.spc.c=e.target.value;draw();return}if(a==='spc-l'){S.spc.l=e.target.value;draw();return}if(e.target.dataset.r==='doe'){const k=e.target.dataset.i;S.doe[k]=+e.target.value;draw();const el=document.getElementById('doe-'+k);if(el)el.focus();return}if(e.target.dataset.r==='pa-us'){S.pa.us=+e.target.value;draw();const el=document.getElementById('pa-us');if(el)el.focus();return}}const c=e.target.dataset.c;if(c){S.pm[c]=e.target.value;const id=e.target.id;draw();const el=document.getElementById(id);if(el){el.focus()}}});
+
+/* ---------- experiencia ---------- */
+const jobs=[
+ {w:'Ene 2026 – hoy',s:2026,e:2027,t:'IT Technician / Data & Automation Analyst',c:'Grupo Cosmos XXI',li:['Análisis estadístico de calidad con Python y R sobre cubos OLAP (control estadístico de procesos)','Automatización de procesos con Power Automate y Power Apps','Agentes de IA con Copilot Studio y la API de Claude','Lectura de documentos con Python y OCR; SharePoint como base documental','Formaciones internas: uso de las apps, digitalización, agentes de IA y Microsoft Copilot 365'],proj:[['Reports Hub','Web en Node y SQL Server con 5 informes sobre los OLAP: autocontroles con Cpk, preparaciones, ventas frente a presupuesto, scrap y PPM, y compras','bi','cat'],['Agente KPI','Chat en el cuadro de KPIs con tool use de Claude sobre los datos reales','ck','chat'],['Agente 3DExperience','Del PDF de proyectos y el CSV de tareas al informe Excel de retrasos, con IA','ck','otros'],['Agente Radar','Entrevista al equipo y detecta tareas automatizables','ck','radar'],['Flujo documental','SharePoint, Python, Excel, PDF y resumen con IA','ck','docs'],['Hub de RRHH y Medio Ambiente','Portal de personas y, en medio ambiente, una sola fuente de datos para los KPIs y el informe no financiero (EINF)','hub','org'],['Autocontroles SPC','Estadística con Python y R sobre cubos OLAP: Cp, Cpk y gráficos de control','bi','spc'],['Dashboards de planta','Webs propias sobre los OLAP de SAP: OEE con datos de PLC, scrap y PPM, mantenimiento IATF, ventas frente a presupuesto','bi','dash'],['Plataforma de compras','Pedidos y aprobaciones contra SAP, firma con doble factor y control de presupuesto','bi','cat'],['Corrector PDF','Corrige solo el verde/rojo de los informes de medición según su tolerancia, en Python','ck','otros']]},
+ {w:'2025 – hoy',s:2025,e:2027,t:'Desarrolladora independiente de apps',c:'Proyectos para clientes',li:['Apps web a medida con Google Workspace, correos automáticos y entrega llave en mano'],proj:[['Alianza Navarra 2030','Plataforma de planificación y evaluación para una consultora medioambiental (vía ZUBI)','an','panel'],['Voluntariado y actividades','Suite de 4 apps para una asociación de Pamplona','fx','horas'],['App de restaurante','Facturas, reservas, caja, proveedores y banco para un restaurante en México','pm','fact']]},
+ {w:'May 2024 – ene 2026',s:2024.35,e:2026,t:'Analista de Datos Power BI',c:'Granja Los Alecos SLU',li:['Dashboards en Power BI de producción, compras, pruebas y diseño de experimentos (ANOVA)','Informes paginados (.rdl) con Power BI Report Builder y facturación automática a proveedores con Power Automate','Informes en PDF dentro de Teams con Power Apps, sin licencias Premium','<span class="hl">+25%</span> de eficiencia operativa','<span class="hl">−40%</span> de tiempo dedicado al reporting'],proj:[['★ Sin licencias Premium','Report Builder, Power Automate y Power Apps en Teams, sin coste extra','pa','lic'],['Dashboards de producción, compras y pruebas','Producción, gasto en compras, ensayos de laboratorio y campo','pa','gdash'],['Diseño de experimentos','Factorial 2×2 con ANOVA para decidir con datos','pa','doe'],['Informes paginados (.rdl)','Formato fijo, se generan y se envían solos','pa','rdl'],['Facturas a proveedores','Una plantilla, PIN de control y envío automático','pa','fact'],['Informes en Teams','PDF en Power Apps sin licencias Premium','pa','teams']]},
+ {w:'Sep 2023 – abr 2024',s:2023.67,e:2024.3,t:'Analista de Riesgos EHS (prácticas)',c:'Hydro-Navarra',li:['Proyecto de digitalización de la planta para eliminar el papel','Formación al personal en el uso de las apps y la digitalización','App para reportar incidencias de equipos (carretillas, grúas) a mantenimiento, con avisos automáticos por correo','Revisiones de seguridad digitales que bloquean el equipo si hay un fallo','<span class="hl">−35%</span> de tiempo en el reporte HSE'],proj:[['Incidencias a mantenimiento','Carretillas y grúas, con aviso por correo','hn','inc'],['Revisiones de seguridad','Checklist digital que bloquea el equipo','hn','rev'],['Dashboard EHS','Reporte HSE en Power BI','hn','dash']]},
+ {w:'Ene 2021 – jun 2021',s:2021,e:2021.5,t:'English Coach (voluntariado)',c:'EDUCAFIN Guanajuato (México)',li:['Clases online de inglés para jóvenes','Clubes de conversación y asesoría de gramática']},
+ {w:'Sep 2019 – jul 2020',s:2019.67,e:2020.55,t:'Profesora de inglés · asesora externa',c:'PRONI Guanajuato (México)',li:['Clases de inglés en primaria, de 1.º a 6.º','Clubes de conversación']},
+ {w:'Ene 2018 – jun 2019',s:2018,e:2019.5,t:'Consultora ambiental y analista de datos',c:'BIMAS, S.A. de C.V. (México)',li:['Análisis de datos y Manifestaciones de Impacto Ambiental','Supervisión de campo y gestión de personal','Formación en seguridad, residuos y normativa ambiental']},
+ {w:'Ago 2017 – dic 2017',s:2017.6,e:2018,t:'Asistente EHS',c:'Eaton Hydraulics (México)',li:['Gestión de residuos','Formación en residuos, incidentes y EPP','Cumplimiento de la normativa de seguridad, higiene y medio ambiente']},
+];
+const t0=2017.5,t1=2027;
+function drawJobs(){$('#tl').innerHTML=jobs.map((j0,ji)=>{const je=JEN[ji],j=L==='en'?{...j0,w:je.w,t:je.t,c:je.c,li:je.li}:j0;return `<div class="job"><div><p class="when">${j.w}</p><div class="span"><i style="left:${(j.s-t0)/(t1-t0)*100}%;right:${100-(j.e-t0)/(t1-t0)*100}%"></i></div></div>
+ <div><h3>${esc(j.t)}<span>${esc(j.c)}</span></h3><ul>${j.li.map(x=>`<li>${x}</li>`).join('')}</ul>${j.proj?`<div class="proj">${j.proj.map((p,pi)=>`<button data-a="goapp" data-i="${p[2]}|${p[3]}"><b>${esc(L==='en'?je.proj[pi][0]:p[0])}</b><span>${esc(L==='en'?je.proj[pi][1]:p[1])}</span><span class="go2">${T('Probar →','Try it →')}</span></button>`).join('')}</div>`:''}</div></div>`}).join('')}
+drawJobs();
+
+for(const k in MC)send(k,MC[k][0][0],EX);send('pm','pm-hor');send('fx','fx-new');S.mo=0;S.booted=1;
+let DL=null;if(window.claude&&claude.use)claude.use('downloads').then(d=>{DL=d}).catch(()=>{});
+document.addEventListener('click',e=>{const a=e.target.closest('[data-cv]');if(!a||!window.claude)return;e.preventDefault();const f=a.getAttribute('href');fetch(f).then(r=>r.blob()).then(b=>DL?DL.save({filename:f,data:b}):Promise.reject({code:'unavailable'})).catch(er=>{if(er&&er.code!=='declined')toast('CV',T('No se pudo descargar aquí. Ábrelo desde la web publicada.','Could not download here. Open it from the published site.'),'')})},true);
+$('#toast').addEventListener('click',()=>{$('#toast').hidden=true;act['mail-go']()});
+draw();
+if(location.hash.startsWith('#p=')){const h=decodeURIComponent(location.hash.slice(3)).split('&');if(h[1]==='shot')document.body.classList.add('shot');setTimeout(()=>{act.goapp(h[0]);if(h[1]==='shot')scrollTo(0,0)},50)}
+}
+</script>
+</body>
+</html>
